@@ -75,7 +75,6 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border: 3px s
 .total-label { margin: 0; color: #344238; font-size: 11px; font-weight: 650; }
 .total-note { margin: 4px 0 0; color: #7d8980; font-size: 9px; }
 .total-price { color: #1e5839; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: clamp(23px, 3vw, 31px); font-weight: 650; letter-spacing: -.08em; white-space: nowrap; }
-.estimate-formula { margin: 11px 0 14px; color: #879189; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 9px; text-align: center; }
 .estimate-cta { min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 0 16px; border: 1px solid var(--green); border-radius: 5px; color: #fff; background: var(--green); font-size: 11px; font-weight: 700; transition: background .18s ease, transform .18s ease; }
 .estimate-cta:hover { transform: translateY(-1px); background: var(--green-dark); }
 .estimate-footnote { margin: 12px 0 0; color: #8a948d; font-size: 9px; line-height: 1.5; text-align: center; }

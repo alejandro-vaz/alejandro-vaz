@@ -29,7 +29,7 @@ export default function App(): React.ReactNode {
     const files = fileSteps[fileStep];
     const linesPerFile = lineSteps[lineStep];
     const selectedComplexity = complexityLevels.find((level) => level.id === complexity) ?? complexityLevels[1];
-    const estimate = (files * linesPerFile * selectedComplexity.multiplier) / 10;
+    const estimate = files * linesPerFile * selectedComplexity.multiplier;
     const contactBody = [
         'Hi Alejandro,',
         '',
@@ -137,7 +137,6 @@ export default function App(): React.ReactNode {
                             </div>
                             <output className="total-price">{formatCurrency(estimate)}</output>
                         </div>
-                        <p className="estimate-formula">{files} files × {linesPerFile.toLocaleString('en-US')} lines × {selectedComplexity.multiplier} ÷ 10</p>
                         <a className="estimate-cta" href={contactHref}>Discuss your estimate <span aria-hidden="true">↗</span></a>
                         <p className="estimate-footnote">Final scope and pricing are confirmed after a quick repository review.</p>
                     </section>
