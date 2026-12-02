@@ -22,14 +22,15 @@ function formatCurrency(value: number): string {
 }
 
 export default function App(): React.ReactNode {
-    const [fileStep, setFileStep] = useState(7);
-    const [lineStep, setLineStep] = useState(9);
+    const [fileStep, setFileStep] = useState(3);
+    const [lineStep, setLineStep] = useState(5);
     const [complexity, setComplexity] = useState<Complexity>('medium');
 
     const files = fileSteps[fileStep];
     const linesPerFile = lineSteps[lineStep];
     const selectedComplexity = complexityLevels.find((level) => level.id === complexity) ?? complexityLevels[1];
     const estimate = files * linesPerFile * selectedComplexity.multiplier;
+    const estimatedDays = Math.ceil(files * linesPerFile * (100 / selectedComplexity.multiplier));
     const contactBody = [
         'Hi Alejandro,',
         '',
@@ -38,6 +39,7 @@ export default function App(): React.ReactNode {
         `Files: ${files}`,
         `Approx. lines per file: ${linesPerFile.toLocaleString('en-US')}`,
         `Complexity: ${selectedComplexity.label}`,
+        `Estimated time: ${estimatedDays.toLocaleString('en-US')} days`,
         '',
         'Project details:',
     ].join('\n');
@@ -131,11 +133,17 @@ export default function App(): React.ReactNode {
                         </fieldset>
 
                         <div className="estimate-total" aria-live="polite" aria-atomic="true">
-                            <div>
-                                <p className="total-label">Estimated project price</p>
-                                <p className="total-note">A useful starting point for scoping</p>
+                            <div className="estimate-metric">
+                                <div>
+                                    <p className="total-label">Estimated project price</p>
+                                    <p className="total-note">A useful starting point for scoping</p>
+                                </div>
+                                <output className="total-price">{formatCurrency(estimate)}</output>
                             </div>
-                            <output className="total-price">{formatCurrency(estimate)}</output>
+                            <div className="estimate-time">
+                                <span>Estimated time</span>
+                                <strong>{estimatedDays.toLocaleString('en-US')} days</strong>
+                            </div>
                         </div>
                         <a className="estimate-cta" href={contactHref}>Discuss your estimate <span aria-hidden="true">↗</span></a>
                         <p className="estimate-footnote">Final scope and pricing are confirmed after a quick repository review.</p>
