@@ -2,6 +2,17 @@ import React, {useState} from 'react';
 
 const fileSteps = [1, 2, 3, 5, 8, 12, 16, 24, 32, 48, 64, 80, 100];
 const lineSteps = [25, 50, 75, 100, 150, 200, 300, 450, 600, 850, 1100, 1400, 1800, 2300, 2900, 3600, 4300, 5000];
+const warrantyOptions = [
+    {label: '1 week', multiplier: 1},
+    {label: '2 weeks', multiplier: 1.1},
+    {label: '1 month', multiplier: 1.25},
+    {label: '3 months', multiplier: 1.5},
+    {label: '6 months', multiplier: 2},
+    {label: '9 months', multiplier: 2.5},
+    {label: '1 year', multiplier: 3},
+    {label: '2 years', multiplier: 4},
+    {label: '3 years', multiplier: 5},
+] as const;
 
 const complexityLevels = [
     {id: 'low', label: 'Low', multiplier: 0.25, note: 'Straightforward code'},
@@ -24,12 +35,14 @@ function formatCurrency(value: number): string {
 export default function App(): React.ReactNode {
     const [fileStep, setFileStep] = useState(3);
     const [lineStep, setLineStep] = useState(5);
+    const [warrantyStep, setWarrantyStep] = useState(0);
     const [complexity, setComplexity] = useState<Complexity>('medium');
 
     const files = fileSteps[fileStep];
     const linesPerFile = lineSteps[lineStep];
+    const warranty = warrantyOptions[warrantyStep];
     const selectedComplexity = complexityLevels.find((level) => level.id === complexity) ?? complexityLevels[1];
-    const estimate = files * linesPerFile * selectedComplexity.multiplier;
+    const estimate = files * linesPerFile * selectedComplexity.multiplier * warranty.multiplier;
     const estimatedDays = Math.ceil((files * selectedComplexity.multiplier * linesPerFile) / 100);
     const contactBody = [
         'Hi Alejandro,',
@@ -39,6 +52,7 @@ export default function App(): React.ReactNode {
         `Files: ${files}`,
         `Approx. lines per file: ${linesPerFile.toLocaleString('en-US')}`,
         `Complexity: ${selectedComplexity.label}`,
+        `Bug-fix warranty: ${warranty.label}`,
         `Estimated time: ${estimatedDays} days`,
         '',
         'Project details:',
@@ -113,6 +127,24 @@ export default function App(): React.ReactNode {
                             <div className="range-ends"><span>25 lines</span><span>5,000 lines</span></div>
                         </div>
 
+                        <div className="slider-field">
+                            <div className="field-label-row">
+                                <label htmlFor="warranty-period">Bug-fix warranty</label>
+                                <output htmlFor="warranty-period" className="field-value">{warranty.label}</output>
+                            </div>
+                            <input
+                                id="warranty-period"
+                                type="range"
+                                min="0"
+                                max={warrantyOptions.length - 1}
+                                step="1"
+                                value={warrantyStep}
+                                aria-valuetext={`${warranty.label} bug-fix warranty`}
+                                onChange={(event) => setWarrantyStep(Number(event.currentTarget.value))}
+                            />
+                            <div className="range-ends"><span>1 week</span><span>3 years</span></div>
+                        </div>
+
                         <fieldset className="complexity-field">
                             <legend>Complexity</legend>
                             <div className="complexity-options">
@@ -126,7 +158,6 @@ export default function App(): React.ReactNode {
                                             onChange={() => setComplexity(level.id)}
                                         />
                                         <span className="complexity-name">{level.label}</span>
-                                        <span className="complexity-multiplier">×{level.multiplier}</span>
                                     </label>
                                 ))}
                             </div>
