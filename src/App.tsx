@@ -20,6 +20,15 @@ const complexityLevels = [
     {id: 'high', label: 'High', multiplier: 1, note: 'Complex behavior'},
 ] as const;
 
+const deliverables = [
+    {title: 'Main implementation', description: 'The migrated functionality implemented in Rust.'},
+    {title: 'CI + build workflow', description: 'Build and continuous integration setup for the Rust code.'},
+    {title: 'Testing', description: 'Tests to check behavior and catch regressions.'},
+    {title: 'Benchmarking', description: 'Benchmarks to measure and track performance.'},
+    {title: 'Fuzzing', description: 'Fuzz targets to exercise edge cases and unexpected input.'},
+    {title: 'Documentation', description: 'Setup, usage, and migration notes for the delivered code.'},
+];
+
 type Complexity = (typeof complexityLevels)[number]['id'];
 
 const emailAddress = 'alejandro.vaz.myt@gmail.com';
@@ -170,6 +179,14 @@ export default function App(): React.ReactNode {
                     </section>
                 </section>
 
+                <section className="warranty-note" aria-labelledby="warranty-note-heading">
+                    <div className="warranty-note-heading">
+                        <p className="eyebrow">BUG-FIX WARRANTY</p>
+                        <h2 id="warranty-note-heading">What’s covered</h2>
+                    </div>
+                    <p>The warranty covers bugs attributable to my migration. It doesn’t cover bugs already present in the original code.</p>
+                </section>
+
                 <section className="approach" id="approach" aria-labelledby="approach-heading">
                     <div className="section-intro">
                         <p className="eyebrow">A CALM, CONTROLLED MIGRATION</p>
@@ -191,6 +208,22 @@ export default function App(): React.ReactNode {
                             <h3>Prove each step</h3>
                             <p>Use your tests and review process to check behavior as Rust takes over.</p>
                         </article>
+                    </div>
+                </section>
+
+                <section className="deliverables" aria-labelledby="deliverables-heading">
+                    <div className="section-intro">
+                        <p className="eyebrow">WHAT’S DELIVERED</p>
+                        <h2 id="deliverables-heading">Everything needed to build, test, and maintain the Rust code.</h2>
+                    </div>
+                    <div className="deliverables-grid">
+                        {deliverables.map((item, index) => (
+                            <article className="deliverable-card" key={item.title}>
+                                <span className="deliverable-number">0{index + 1}</span>
+                                <h3>{item.title}</h3>
+                                <p>{item.description}</p>
+                            </article>
+                        ))}
                     </div>
                 </section>
 
