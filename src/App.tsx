@@ -35,7 +35,7 @@ function formatCurrency(value: number): string {
 export default function App(): React.ReactNode {
     const [fileStep, setFileStep] = useState(3);
     const [lineStep, setLineStep] = useState(5);
-    const [warrantyStep, setWarrantyStep] = useState(0);
+    const [warrantyStep, setWarrantyStep] = useState(1);
     const [complexity, setComplexity] = useState<Complexity>('medium');
 
     const files = fileSteps[fileStep];
@@ -61,17 +61,6 @@ export default function App(): React.ReactNode {
 
     return (
         <div className="site-shell">
-            <header className="site-header">
-                <a className="brand" href="#top" aria-label="Alejandro Vaz, home">
-                    <span className="brand-mark" aria-hidden="true">A<span>V</span></span>
-                    <span>Alejandro Vaz</span>
-                </a>
-                <nav aria-label="Main navigation">
-                    <a className="nav-link" href="#approach">Approach</a>
-                    <a className="nav-cta" href="#estimate">Get an estimate <span aria-hidden="true">↗</span></a>
-                </nav>
-            </header>
-
             <main id="top">
                 <section className="hero" aria-labelledby="hero-heading">
                     <div className="hero-copy">

@@ -25,16 +25,7 @@ button, input { font: inherit; }
 a:focus-visible, input:focus-visible { outline: 3px solid #6c9e78; outline-offset: 4px; }
 
 .site-shell { width: min(100% - 64px, 1180px); margin: 0 auto; }
-.site-header { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
-.brand { display: inline-flex; align-items: center; gap: 11px; font-size: 14px; font-weight: 650; letter-spacing: -.025em; }
-.brand-mark { width: 31px; height: 31px; display: flex; align-items: center; justify-content: center; border-radius: 9px; color: #fff; background: var(--green); font-size: 12px; font-weight: 700; letter-spacing: -.09em; }
-.brand-mark span { margin-left: -2px; color: #c9e2ce; }
-.site-header nav { display: flex; align-items: center; gap: 32px; }
-.nav-link { color: #56635b; font-size: 12px; font-weight: 550; transition: color .18s ease; }
-.nav-link:hover { color: var(--green); }
-.nav-cta { min-height: 40px; display: inline-flex; align-items: center; gap: 13px; padding: 0 15px; border: 1px solid #d5ded5; border-radius: 6px; color: var(--green-dark); background: #fbfcf9; font-size: 11px; font-weight: 650; transition: background .18s ease, border-color .18s ease; }
-.nav-cta:hover { border-color: #9eb6a1; background: #fff; }
-.nav-cta span, .text-cta span, .closing-button span { font-size: 14px; }
+.text-cta span, .closing-button span { font-size: 14px; }
 
 .hero { display: grid; grid-template-columns: minmax(0, .93fr) minmax(390px, .87fr); align-items: center; gap: clamp(42px, 7vw, 94px); padding: 76px 0 100px; }
 .hero-copy { padding: 4px 0 0 12px; }
@@ -115,12 +106,6 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border: 3px s
 
 @media (max-width: 600px) {
     .site-shell { width: min(100% - 36px, 480px); }
-    .site-header { min-height: 70px; }
-    .brand { gap: 8px; font-size: 12px; }
-    .brand-mark { width: 28px; height: 28px; border-radius: 8px; font-size: 11px; }
-    .site-header nav { gap: 14px; }
-    .nav-link { display: none; }
-    .nav-cta { min-height: 36px; gap: 8px; padding: 0 11px; font-size: 10px; }
     .hero { gap: 35px; padding: 47px 0 57px; }
     .eyebrow { font-size: 8px; }
     .hero h1 { margin: 19px 0 15px; font-size: clamp(46px, 13vw, 65px); }
