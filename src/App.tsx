@@ -4,14 +4,13 @@ const fileSteps = [1, 2, 3, 5, 8, 12, 16, 24, 32, 40, 50];
 const lineSteps = [25, 50, 75, 100, 150, 200, 300, 450, 600, 850, 1100, 1400, 1800, 2300, 2600, 2800, 3000];
 const warrantyOptions = [
     {label: '1 week', multiplier: 1},
-    {label: '2 weeks', multiplier: 1.1},
-    {label: '1 month', multiplier: 1.25},
-    {label: '3 months', multiplier: 1.5},
-    {label: '6 months', multiplier: 2},
-    {label: '9 months', multiplier: 2.5},
-    {label: '1 year', multiplier: 3},
-    {label: '2 years', multiplier: 4},
-    {label: '3 years', multiplier: 5},
+    {label: '2 weeks', multiplier: 1.01},
+    {label: '1 month', multiplier: 1.03},
+    {label: '3 months', multiplier: 1.08},
+    {label: '6 months', multiplier: 1.15},
+    {label: '1 year', multiplier: 1.25},
+    {label: '2 years', multiplier: 1.45},
+    {label: '3 years', multiplier: 1.65},
 ] as const;
 
 const addOnOptions = [
@@ -48,8 +47,8 @@ export default function App(): React.ReactNode {
     const selectedAddOnOptions = addOnOptions.filter((option) => selectedAddOns.includes(option.id));
     const addOnPriceMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.priceMultiplier, 1);
     const addOnTimeMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.timeMultiplier, 1);
-    const estimate = Math.pow(files, 0.9) * linesPerFile * 0.5 * warranty.multiplier * addOnPriceMultiplier;
-    const estimatedDays = Math.ceil((files * 0.5 * linesPerFile * addOnTimeMultiplier) / 100);
+    const estimate = Math.pow(files, 0.9) * linesPerFile * warranty.multiplier * addOnPriceMultiplier;
+    const estimatedDays = Math.ceil((files * linesPerFile * addOnTimeMultiplier) / 100);
     const contactBody = [
         'Hi Alejandro,',
         '',
