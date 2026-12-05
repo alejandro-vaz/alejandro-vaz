@@ -14,12 +14,6 @@ const warrantyOptions = [
     {label: '3 years', multiplier: 5},
 ] as const;
 
-const complexityLevels = [
-    {id: 'low', label: 'Low', multiplier: 0.25, note: 'Straightforward code'},
-    {id: 'medium', label: 'Medium', multiplier: 0.5, note: 'Some dependencies'},
-    {id: 'high', label: 'High', multiplier: 1, note: 'Complex behavior'},
-] as const;
-
 const addOnOptions = [
     {id: 'integrationTests', label: 'Integration tests for public endpoints', priceMultiplier: 1.15, timeMultiplier: 1.15},
     {id: 'fuzzing', label: 'Fuzzing for public endpoints', priceMultiplier: 1.15, timeMultiplier: 1.15},
@@ -29,7 +23,6 @@ const addOnOptions = [
     {id: 'ci', label: 'CI', priceMultiplier: 1.05, timeMultiplier: 1},
 ] as const;
 
-type Complexity = (typeof complexityLevels)[number]['id'];
 type AddOn = (typeof addOnOptions)[number]['id'];
 
 const emailAddress = 'alejandro.vaz.myt@gmail.com';
@@ -46,19 +39,17 @@ export default function App(): React.ReactNode {
     const [fileStep, setFileStep] = useState(3);
     const [lineStep, setLineStep] = useState(5);
     const [warrantyStep, setWarrantyStep] = useState(1);
-    const [complexity, setComplexity] = useState<Complexity>('medium');
     const [selectedAddOns, setSelectedAddOns] = useState<AddOn[]>([]);
     const [projectDetails, setProjectDetails] = useState('');
 
     const files = fileSteps[fileStep];
     const linesPerFile = lineSteps[lineStep];
     const warranty = warrantyOptions[warrantyStep];
-    const selectedComplexity = complexityLevels.find((level) => level.id === complexity) ?? complexityLevels[1];
     const selectedAddOnOptions = addOnOptions.filter((option) => selectedAddOns.includes(option.id));
     const addOnPriceMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.priceMultiplier, 1);
     const addOnTimeMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.timeMultiplier, 1);
-    const estimate = Math.pow(files, 0.75) * linesPerFile * selectedComplexity.multiplier * warranty.multiplier * addOnPriceMultiplier;
-    const estimatedDays = Math.ceil((files * selectedComplexity.multiplier * linesPerFile * addOnTimeMultiplier) / 100);
+    const estimate = Math.pow(files, 0.75) * linesPerFile * 0.5 * warranty.multiplier * addOnPriceMultiplier;
+    const estimatedDays = Math.ceil((files * 0.5 * linesPerFile * addOnTimeMultiplier) / 100);
     const contactBody = [
         'Hi Alejandro,',
         '',
@@ -66,7 +57,6 @@ export default function App(): React.ReactNode {
         `Estimate: ${formatCurrency(estimate)} USD`,
         `Files: ${files}`,
         `Approx. lines per file: ${linesPerFile.toLocaleString('en-US')}`,
-        `Complexity: ${selectedComplexity.label}`,
         `Bug-fix warranty: ${warranty.label}`,
         `Add-ons: ${selectedAddOnOptions.length ? selectedAddOnOptions.map((option) => option.label).join(', ') : 'None'}`,
         `Estimated time: ${estimatedDays} days`,
@@ -88,116 +78,98 @@ export default function App(): React.ReactNode {
                         <p className="hero-caption">A practical path to safer, dependable systems software.</p>
                     </div>
 
-                        <section className="estimate-card" id="estimate" aria-labelledby="estimate-heading">
-                            <div className="estimate-card-head">
-                                <div>
-                                    <p className="eyebrow">PROJECT PLANNER</p>
-                                    <h2 id="estimate-heading">Estimate your migration</h2>
-                                </div>
-                                <span className="estimate-icon" aria-hidden="true">↗</span>
+                    <section className="estimate-card" id="estimate" aria-labelledby="estimate-heading">
+                        <div className="estimate-card-head">
+                            <div>
+                                <p className="eyebrow">PROJECT PLANNER</p>
+                                <h2 id="estimate-heading">Estimate your migration</h2>
                             </div>
+                            <span className="estimate-icon" aria-hidden="true">↗</span>
+                        </div>
 
-                            <div className="slider-field">
-                                <div className="field-label-row">
-                                    <label htmlFor="file-count">Number of files</label>
-                                    <output htmlFor="file-count" className="field-value">{files}</output>
-                                </div>
-                                <input
-                                    id="file-count"
-                                    type="range"
-                                    min="0"
-                                    max={fileSteps.length - 1}
-                                    step="1"
-                                    value={fileStep}
-                                    aria-valuetext={`${files} files`}
-                                    onChange={(event) => setFileStep(Number(event.currentTarget.value))}
-                                />
-                                <div className="range-ends"><span>1 file</span><span>50 files</span></div>
+                        <div className="slider-field">
+                            <div className="field-label-row">
+                                <label htmlFor="file-count">Number of files</label>
+                                <output htmlFor="file-count" className="field-value">{files}</output>
                             </div>
+                            <input
+                                id="file-count"
+                                type="range"
+                                min="0"
+                                max={fileSteps.length - 1}
+                                step="1"
+                                value={fileStep}
+                                aria-valuetext={`${files} files`}
+                                onChange={(event) => setFileStep(Number(event.currentTarget.value))}
+                            />
+                            <div className="range-ends"><span>1 file</span><span>50 files</span></div>
+                        </div>
 
-                            <div className="slider-field">
-                                <div className="field-label-row">
-                                    <label htmlFor="line-count">Lines of code per file</label>
-                                    <output htmlFor="line-count" className="field-value">{linesPerFile.toLocaleString('en-US')}</output>
-                                </div>
-                                <input
-                                    id="line-count"
-                                    type="range"
-                                    min="0"
-                                    max={lineSteps.length - 1}
-                                    step="1"
-                                    value={lineStep}
-                                    aria-valuetext={`${linesPerFile.toLocaleString('en-US')} lines per file`}
-                                    onChange={(event) => setLineStep(Number(event.currentTarget.value))}
-                                />
-                                <div className="range-ends"><span>25 lines</span><span>3,000 lines</span></div>
+                        <div className="slider-field">
+                            <div className="field-label-row">
+                                <label htmlFor="line-count">Lines of code per file</label>
+                                <output htmlFor="line-count" className="field-value">{linesPerFile.toLocaleString('en-US')}</output>
                             </div>
+                            <input
+                                id="line-count"
+                                type="range"
+                                min="0"
+                                max={lineSteps.length - 1}
+                                step="1"
+                                value={lineStep}
+                                aria-valuetext={`${linesPerFile.toLocaleString('en-US')} lines per file`}
+                                onChange={(event) => setLineStep(Number(event.currentTarget.value))}
+                            />
+                            <div className="range-ends"><span>25 lines</span><span>3,000 lines</span></div>
+                        </div>
 
-                            <div className="slider-field">
-                                <div className="field-label-row">
-                                    <label htmlFor="warranty-period">Bug-fix warranty</label>
-                                    <output htmlFor="warranty-period" className="field-value">{warranty.label}</output>
-                                </div>
-                                <input
-                                    id="warranty-period"
-                                    type="range"
-                                    min="0"
-                                    max={warrantyOptions.length - 1}
-                                    step="1"
-                                    value={warrantyStep}
-                                    aria-valuetext={`${warranty.label} bug-fix warranty`}
-                                    onChange={(event) => setWarrantyStep(Number(event.currentTarget.value))}
-                                />
-                                <div className="range-ends"><span>1 week</span><span>3 years</span></div>
+                        <div className="slider-field">
+                            <div className="field-label-row">
+                                <label htmlFor="warranty-period">Bug-fix warranty</label>
+                                <output htmlFor="warranty-period" className="field-value">{warranty.label}</output>
                             </div>
+                            <input
+                                id="warranty-period"
+                                type="range"
+                                min="0"
+                                max={warrantyOptions.length - 1}
+                                step="1"
+                                value={warrantyStep}
+                                aria-valuetext={`${warranty.label} bug-fix warranty`}
+                                onChange={(event) => setWarrantyStep(Number(event.currentTarget.value))}
+                            />
+                            <div className="range-ends"><span>1 week</span><span>3 years</span></div>
+                        </div>
 
-                            <fieldset className="complexity-field">
-                                <legend>Complexity</legend>
-                                <div className="complexity-options">
-                                    {complexityLevels.map((level) => (
-                                        <label className={`complexity-option${complexity === level.id ? ' is-selected' : ''}`} key={level.id}>
+                        <fieldset className="addon-field">
+                            <legend>Optional add-ons</legend>
+                            <div className="addon-options">
+                                {addOnOptions.map((option) => {
+                                    const checked = selectedAddOns.includes(option.id);
+                                    return (
+                                        <label className={`addon-option${checked ? ' is-selected' : ''}`} key={option.id}>
                                             <input
-                                                type="radio"
-                                                name="complexity"
-                                                value={level.id}
-                                                checked={complexity === level.id}
-                                                onChange={() => setComplexity(level.id)}
+                                                type="checkbox"
+                                                checked={checked}
+                                                onChange={(event) => {
+                                                    const isChecked = event.currentTarget.checked;
+                                                    setSelectedAddOns((current) => isChecked
+                                                        ? [...current, option.id]
+                                                        : current.filter((id) => id !== option.id));
+                                                }}
                                             />
-                                            <span className="complexity-name">{level.label}</span>
+                                            <span className="addon-option-copy">
+                                                <span className="addon-name">{option.label}</span>
+                                            </span>
                                         </label>
-                                    ))}
-                                </div>
-                            </fieldset>
-
-                            <fieldset className="addon-field">
-                                <legend>Optional add-ons</legend>
-                                <div className="addon-options">
-                                    {addOnOptions.map((option) => {
-                                        const checked = selectedAddOns.includes(option.id);
-                                        return (
-                                            <label className={`addon-option${checked ? ' is-selected' : ''}`} key={option.id}>
-                                                <input
-                                                    type="checkbox"
-                                                    checked={checked}
-                                                    onChange={(event) => {
-                                                        const isChecked = event.currentTarget.checked;
-                                                        setSelectedAddOns((current) => isChecked
-                                                            ? [...current, option.id]
-                                                            : current.filter((id) => id !== option.id));
-                                                    }}
-                                                />
-                                                <span className="addon-option-copy">
-                                                    <span className="addon-name">{option.label}</span>
-                                                </span>
-                                            </label>
-                                        );
-                                    })}
-                                </div>
-                            </fieldset>
+                                    );
+                                })}
+                            </div>
+                        </fieldset>
 
                         <a className="estimate-cta" href="#what-you-get">Review your package <span aria-hidden="true">↓</span></a>
                         <p className="estimate-footnote">Your package and estimate update below as you adjust these options.</p>
-                        </section>
+                    </section>
                 </section>
 
                 <section className="what-you-get-section" id="what-you-get" aria-labelledby="what-you-get-heading">
