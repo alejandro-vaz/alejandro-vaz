@@ -15,11 +15,11 @@ const warrantyOptions = [
 ] as const;
 
 const addOnOptions = [
-    {id: 'integrationTests', label: 'Integration tests for public endpoints', priceMultiplier: 1.15, timeMultiplier: 1.15},
-    {id: 'fuzzing', label: 'Fuzzing for public endpoints', priceMultiplier: 1.15, timeMultiplier: 1.15},
-    {id: 'documentation', label: 'Documentation for public endpoints', priceMultiplier: 1.1, timeMultiplier: 1.2},
-    {id: 'buildScript', label: 'Build script', priceMultiplier: 1.05, timeMultiplier: 1.05},
-    {id: 'benchmarking', label: 'Benchmarking', priceMultiplier: 1.2, timeMultiplier: 1.2},
+    {id: 'integrationTests', label: 'Integration tests for public endpoints', priceMultiplier: 1.2, timeMultiplier: 1.15},
+    {id: 'fuzzing', label: 'Fuzzing for public endpoints', priceMultiplier: 1.25, timeMultiplier: 1.15},
+    {id: 'documentation', label: 'Documentation for public endpoints', priceMultiplier: 1.25, timeMultiplier: 1.2},
+    {id: 'buildScript', label: 'Build script', priceMultiplier: 1.05, timeMultiplier: 1},
+    {id: 'benchmarking', label: 'Benchmarking', priceMultiplier: 1.15, timeMultiplier: 1.1},
     {id: 'ci', label: 'CI', priceMultiplier: 1.05, timeMultiplier: 1},
 ] as const;
 
@@ -48,7 +48,7 @@ export default function App(): React.ReactNode {
     const selectedAddOnOptions = addOnOptions.filter((option) => selectedAddOns.includes(option.id));
     const addOnPriceMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.priceMultiplier, 1);
     const addOnTimeMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.timeMultiplier, 1);
-    const estimate = Math.pow(files, 0.75) * linesPerFile * 0.5 * warranty.multiplier * addOnPriceMultiplier;
+    const estimate = Math.pow(files, 0.9) * linesPerFile * 0.5 * warranty.multiplier * addOnPriceMultiplier;
     const estimatedDays = Math.ceil((files * 0.5 * linesPerFile * addOnTimeMultiplier) / 100);
     const contactBody = [
         'Hi Alejandro,',
