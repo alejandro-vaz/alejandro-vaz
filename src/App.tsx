@@ -48,7 +48,7 @@ export default function App(): React.ReactNode {
     const addOnPriceMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.priceMultiplier, 1);
     const addOnTimeMultiplier = selectedAddOnOptions.reduce((multiplier, option) => multiplier * option.timeMultiplier, 1);
     const estimate = Math.pow(files, 0.9) * linesPerFile * warranty.multiplier * addOnPriceMultiplier;
-    const estimatedDays = Math.ceil((files * linesPerFile * addOnTimeMultiplier) / 100);
+    const estimatedDays = Math.ceil((files * 0.5 * linesPerFile * addOnTimeMultiplier) / 100);
     const contactBody = [
         'Hi Alejandro,',
         '',
