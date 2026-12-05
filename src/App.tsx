@@ -39,7 +39,7 @@ export default function App(): React.ReactNode {
     const [fileStep, setFileStep] = useState(3);
     const [lineStep, setLineStep] = useState(5);
     const [warrantyStep, setWarrantyStep] = useState(1);
-    const [selectedAddOns, setSelectedAddOns] = useState<AddOn[]>([]);
+    const [selectedAddOns, setSelectedAddOns] = useState<AddOn[]>(['documentation', 'ci']);
     const [projectDetails, setProjectDetails] = useState('');
 
     const files = fileSteps[fileStep];
