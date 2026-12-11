@@ -530,6 +530,33 @@ button {
   transform: translate(2px, -2px);
 }
 
+::view-transition-old(root) {
+  animation: 100ms ease-in both page-blur-out;
+}
+
+::view-transition-new(root) {
+  animation: 140ms ease-out 90ms both page-blur-in;
+}
+
+@keyframes page-blur-out {
+  to {
+    filter: blur(7px);
+    opacity: 0;
+  }
+}
+
+@keyframes page-blur-in {
+  from {
+    filter: blur(7px);
+    opacity: 0;
+  }
+
+  to {
+    filter: blur(0);
+    opacity: 1;
+  }
+}
+
 @media (max-width: 560px) {
   .site-nav,
   .page-shell {
@@ -580,6 +607,11 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+
   .ambient-bubbles *,
   .ambient-bubbles {
     animation: none !important;
