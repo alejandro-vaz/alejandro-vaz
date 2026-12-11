@@ -6,9 +6,9 @@ import { usePageNavigation } from "./page-transition";
 
 const pages = [
   { href: "/learn", label: "Learn" },
-  { href: "/blog", label: "Blog" },
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const;
 

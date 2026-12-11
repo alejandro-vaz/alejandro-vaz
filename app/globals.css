@@ -519,15 +519,25 @@ button {
 }
 
 .contact-method-arrow {
+  display: grid;
+  width: 36px;
+  height: 36px;
   justify-self: end;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-secondary) 60%, transparent);
   color: var(--color-muted);
-  font-size: 1.2rem;
-  transition: color 160ms ease, transform 160ms ease;
+  font-size: 1.05rem;
+  line-height: 1;
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
 
 .contact-method:hover .contact-method-arrow {
+  border-color: color-mix(in srgb, var(--color-accent) 60%, var(--color-border));
+  background: color-mix(in srgb, var(--color-accent) 14%, var(--color-surface));
   color: var(--color-accent);
-  transform: translate(2px, -2px);
+  transform: translate(2px, -2px) scale(1.05);
 }
 
 .blog-content {
