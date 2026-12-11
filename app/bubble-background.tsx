@@ -18,8 +18,8 @@ export default function BubbleBackground() {
     function handlePointerMove(event: PointerEvent) {
       if (event.pointerType === "touch") return;
 
-      pointerX = ((event.clientX / window.innerWidth) - 0.5) * 12;
-      pointerY = ((event.clientY / window.innerHeight) - 0.5) * 10;
+      pointerX = ((event.clientX / window.innerWidth) - 0.5) * 60;
+      pointerY = ((event.clientY / window.innerHeight) - 0.5) * 50;
 
       if (frame) return;
 
