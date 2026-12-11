@@ -8,6 +8,13 @@ const articles = [
     description:
       "A visual tour through headings, links, lists, quotes, code, tables, images, footnotes, and other Markdown elements.",
   },
+  {
+    title: "A calmer way to build for the web",
+    href: "/blog/a-calmer-way-to-build-for-the-web",
+    date: "December 18, 2026",
+    description:
+      "A mock article about making thoughtful technical choices, keeping interfaces clear, and leaving room for the work to evolve.",
+  },
 ];
 
 export default function BlogPage() {
@@ -15,7 +22,7 @@ export default function BlogPage() {
     <section className="blog-directory" aria-label="Blog articles">
       {articles.map((article) => (
         <Link className="blog-directory-card" href={article.href} key={article.href}>
-          <time className="blog-directory-date" dateTime="2026-12-11">
+          <time className="blog-directory-date" dateTime={article.date === "December 11, 2026" ? "2026-12-11" : "2026-12-18"}>
             {article.date}
           </time>
           <h2>{article.title}</h2>
