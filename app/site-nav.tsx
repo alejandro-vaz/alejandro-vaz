@@ -1,16 +1,8 @@
 "use client";
 
-import { useEffect, useRef } from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-
-type ViewTransitionDocument = Document & {
-  startViewTransition?: (callback: () => void | Promise<void>) => void;
-};
-
-type NavigationEvent = {
-  preventDefault: () => void;
-};
+import { usePathname } from "next/navigation";
+import { usePageNavigation } from "./page-transition";
 
 const pages = [
   { href: "/learn", label: "Learn" },
@@ -21,46 +13,7 @@ const pages = [
 
 export default function SiteNav() {
   const pathname = usePathname();
-  const router = useRouter();
-  const pendingNavigation = useRef<{ href: string; finish: () => void } | null>(null);
-
-  useEffect(() => {
-    if (pendingNavigation.current?.href === pathname) {
-      pendingNavigation.current.finish();
-    }
-  }, [pathname]);
-
-  function navigateWithTransition(event: NavigationEvent, href: string) {
-    const transitionDocument = document as ViewTransitionDocument;
-
-    if (
-      !transitionDocument.startViewTransition ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      return;
-    }
-
-    event.preventDefault();
-    pendingNavigation.current?.finish();
-
-    let finishNavigation = () => {};
-    const navigationReady = new Promise<void>((resolve) => {
-      let timeoutId: number;
-      finishNavigation = () => {
-        window.clearTimeout(timeoutId);
-        pendingNavigation.current = null;
-        resolve();
-      };
-
-      timeoutId = window.setTimeout(finishNavigation, 900);
-      pendingNavigation.current = { href, finish: finishNavigation };
-    });
-
-    transitionDocument.startViewTransition(() => {
-      router.push(href);
-      return navigationReady;
-    });
-  }
+  const navigate = usePageNavigation();
 
   return (
     <header className="site-header">
@@ -77,7 +30,10 @@ export default function SiteNav() {
           <Link
             className="site-brand"
             href="/"
-            onNavigate={(event) => navigateWithTransition(event, "/")}
+            onNavigate={(event) => {
+              event.preventDefault();
+              navigate("/");
+            }}
           >
             Alejandro Vaz
           </Link>
@@ -98,7 +54,10 @@ export default function SiteNav() {
               <Link
                 key={href}
                 href={href}
-                onNavigate={(event) => navigateWithTransition(event, href)}
+                onNavigate={(event) => {
+                  event.preventDefault();
+                  navigate(href);
+                }}
               >
                 {label}
               </Link>
