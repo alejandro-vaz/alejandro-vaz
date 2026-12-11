@@ -7,6 +7,7 @@ const pages = [
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
   { href: "/courses", label: "Courses" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export default function SiteNav() {
