@@ -1,23 +1,12 @@
 import Link from "next/link";
 
-const articles = [
-  {
-    title: "Markdown style test",
-    href: "/blog/lorem-ipsum",
-    date: "Dec 11, 2026",
-    dateTime: "2026-12-11",
-    description:
-      "A visual tour through headings, links, lists, quotes, code, tables, images, footnotes, and other Markdown elements.",
-  },
-  {
-    title: "A calmer way to build for the web",
-    href: "/blog/a-calmer-way-to-build-for-the-web",
-    date: "Dec 18, 2026",
-    dateTime: "2026-12-18",
-    description:
-      "A mock article about making thoughtful technical choices, keeping interfaces clear, and leaving room for the work to evolve.",
-  },
-];
+const articles: {
+  title: string;
+  href: string;
+  date: string;
+  dateTime: string;
+  description: string;
+}[] = [];
 
 export default function BlogPage() {
   return (
