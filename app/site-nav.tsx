@@ -8,7 +8,6 @@ const pages = [
   { href: "/learn", label: "Learn" },
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
-  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
@@ -43,8 +42,7 @@ export default function SiteNav() {
         <div className="site-links">
           {pages.map(({ href, label }) => {
             const isCurrentPage =
-              pathname === href ||
-              (href !== "/blog" && pathname.startsWith(`${href}/`));
+              pathname === href || pathname.startsWith(`${href}/`);
 
             return isCurrentPage ? (
               <span
