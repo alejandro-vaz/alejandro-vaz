@@ -27,10 +27,12 @@ export default function BlogPage() {
           <time className="blog-directory-date" dateTime={article.dateTime}>
             {article.date}
           </time>
-          <h2>{article.title}</h2>
-          <p>{article.description}</p>
-          <span className="blog-directory-action">
-            Read article <span aria-hidden="true">↗</span>
+          <div className="blog-directory-copy">
+            <h2>{article.title}</h2>
+            <p>{article.description}</p>
+          </div>
+          <span className="blog-directory-action" aria-hidden="true">
+            ↗
           </span>
         </Link>
       ))}
