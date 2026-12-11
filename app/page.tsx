@@ -35,6 +35,36 @@ export default function Home() {
           />
         </div>
       </section>
+
+      <section className="contact-section" aria-labelledby="contact-title">
+        <h2 className="contact-heading" id="contact-title">
+          Get in touch
+        </h2>
+
+        <div className="contact-options">
+          <a
+            className="contact-option"
+            href="mailto:alejandro.vaz.myt@gmail.com?body=Hello%20Alejandro%2C%0A%0A"
+          >
+            <span className="contact-option-label">Email</span>
+            <span className="contact-option-title">alejandro.vaz.myt@gmail.com</span>
+            <span className="contact-option-detail">
+              Opens a message starting with “Hello Alejandro,”
+            </span>
+          </a>
+
+          <a
+            className="contact-option"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/meet"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="contact-option-label">Meeting</span>
+            <span className="contact-option-title">Meet me</span>
+            <span className="contact-option-detail">Choose a time to talk</span>
+          </a>
+        </div>
+      </section>
     </main>
   );
 }
