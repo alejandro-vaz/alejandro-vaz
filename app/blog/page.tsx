@@ -4,7 +4,7 @@ const articles = [
   {
     title: "Markdown style test",
     href: "/blog/lorem-ipsum",
-    date: "December 11, 2026",
+    date: "Dec 11, 2026",
     dateTime: "2026-12-11",
     description:
       "A visual tour through headings, links, lists, quotes, code, tables, images, footnotes, and other Markdown elements.",
@@ -12,7 +12,7 @@ const articles = [
   {
     title: "A calmer way to build for the web",
     href: "/blog/a-calmer-way-to-build-for-the-web",
-    date: "December 18, 2026",
+    date: "Dec 18, 2026",
     dateTime: "2026-12-18",
     description:
       "A mock article about making thoughtful technical choices, keeping interfaces clear, and leaving room for the work to evolve.",
