@@ -30,7 +30,7 @@ export default function Contact() {
 
           <a
             className="contact-method"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/meet"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
             target="_blank"
             rel="noreferrer"
           >
