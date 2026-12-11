@@ -37,14 +37,21 @@ export function PageTransitionProvider({ children }: { children: ReactNode }) {
 
     pendingPath.current = null;
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setPhase("idle");
-      return;
-    }
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let enterFrame = 0;
+    let settleFrame = 0;
 
-    setPhase("entering");
-    const frame = window.requestAnimationFrame(() => setPhase("idle"));
-    return () => window.cancelAnimationFrame(frame);
+    enterFrame = window.requestAnimationFrame(() => {
+      setPhase(reduceMotion ? "idle" : "entering");
+      if (!reduceMotion) {
+        settleFrame = window.requestAnimationFrame(() => setPhase("idle"));
+      }
+    });
+
+    return () => {
+      window.cancelAnimationFrame(enterFrame);
+      window.cancelAnimationFrame(settleFrame);
+    };
   }, [pathname]);
 
   function navigate(href: string) {

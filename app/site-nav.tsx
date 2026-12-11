@@ -6,6 +6,7 @@ import { usePageNavigation } from "./page-transition";
 
 const pages = [
   { href: "/learn", label: "Learn" },
+  { href: "/blog", label: "Blog" },
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
   { href: "/contact", label: "Contact" },
@@ -41,7 +42,7 @@ export default function SiteNav() {
 
         <div className="site-links">
           {pages.map(({ href, label }) =>
-            pathname === href ? (
+            pathname === href || pathname.startsWith(`${href}/`) ? (
               <span
                 key={href}
                 className="site-link-current"
