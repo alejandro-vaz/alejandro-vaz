@@ -21,23 +21,28 @@ const articles = [
 
 export default function BlogPage() {
   return (
-    <section className="blog-directory" aria-label="Blog articles">
-      {articles.map((article) => (
-        <Link className="blog-directory-card" href={article.href} key={article.href}>
-          <div className="blog-directory-copy">
-            <div className="blog-directory-head">
-              <h2>{article.title}</h2>
-              <time className="blog-directory-date" dateTime={article.dateTime}>
-                {article.date}
-              </time>
+    <>
+      <header className="blog-page-heading">
+        <h1>Blog</h1>
+      </header>
+      <section className="blog-directory" aria-label="Blog articles">
+        {articles.map((article) => (
+          <Link className="blog-directory-card" href={article.href} key={article.href}>
+            <div className="blog-directory-copy">
+              <div className="blog-directory-head">
+                <h2>{article.title}</h2>
+                <time className="blog-directory-date" dateTime={article.dateTime}>
+                  {article.date}
+                </time>
+              </div>
+              <p>{article.description}</p>
             </div>
-            <p>{article.description}</p>
-          </div>
-          <span className="blog-directory-action" aria-hidden="true">
-            ↗
-          </span>
-        </Link>
-      ))}
-    </section>
+            <span className="blog-directory-action" aria-hidden="true">
+              ↗
+            </span>
+          </Link>
+        ))}
+      </section>
+    </>
   );
 }
