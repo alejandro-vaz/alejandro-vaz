@@ -548,6 +548,10 @@ button {
   animation: none;
 }
 
+::view-transition-group(page-content) {
+  animation: none;
+}
+
 ::view-transition-old(site-header) {
   display: none;
 }
