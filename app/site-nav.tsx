@@ -4,9 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const pages = [
+  { href: "/learn", label: "Learn" },
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
-  { href: "/learn-rust", label: "Learn Rust" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
