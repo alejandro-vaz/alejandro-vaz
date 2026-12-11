@@ -1,0 +1,102 @@
+# Markdown style test
+
+This page exercises common Markdown elements so you can check the blog typography and spacing.
+
+## Headings
+
+### Heading level three
+
+#### Heading level four
+
+##### Heading level five
+
+###### Heading level six
+
+## Inline formatting
+
+Regular text with **bold**, *italic*, ***bold italic***, ~~strikethrough~~, and `inline code`. Here is a [link to the blog index](/blog) and an [external link](https://example.com).
+
+## Lists
+
+- Unordered item one
+- Unordered item two
+  - Nested item one
+  - Nested item two
+- Unordered item three
+
+1. Ordered item one
+2. Ordered item two
+   1. Nested ordered item
+   2. Another nested item
+3. Ordered item three
+
+- [x] Completed task
+- [ ] Incomplete task
+
+## Blockquote
+
+> Markdown makes plain text readable while giving it structure.
+>
+> It also supports multiple paragraphs and **inline formatting** inside a quote.
+>
+> > Nested blockquotes help check indentation and borders.
+
+## Code blocks
+
+Inline example: `const answer = 42`.
+
+```js
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet("Markdown"));
+```
+
+```css
+.markdown-example {
+  color: #8bcf9b;
+  padding: 1rem;
+}
+```
+
+## Table
+
+| Feature | Syntax | Expected result |
+| :-- | :--: | --: |
+| Bold | `**text**` | **Strong text** |
+| Italic | `*text*` | *Emphasis* |
+| Code | `` `code` `` | `code` |
+
+## Horizontal rule
+
+---
+
+## Image
+
+![Abstract green landscape placeholder](https://placehold.co/800x360/18211b/edf2ed?text=Markdown+image)
+
+## Footnote
+
+Markdown can include footnotes for extra context.[^note]
+
+[^note]: This is the footnote text. Check its marker, placement, and wrapping.
+
+## HTML and line breaks
+
+First line with a hard break.  
+Second line after two trailing spaces.
+
+<details>
+  <summary>Expandable HTML block</summary>
+
+  This checks whether basic HTML embedded in Markdown is rendered.
+</details>
+
+## Definition list
+
+Markdown
+: A lightweight markup language for formatted text.
+
+MDX
+: Markdown with support for JSX and embedded components.
