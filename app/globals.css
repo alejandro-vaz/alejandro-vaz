@@ -51,6 +51,7 @@ button {
   z-index: 0;
   inset: 0;
   overflow: hidden;
+  view-transition-name: ambient-bubbles;
   pointer-events: none;
   --cursor-x-near: 0px;
   --cursor-y-near: 0px;
@@ -157,6 +158,7 @@ button {
   position: sticky;
   z-index: 10;
   top: 0;
+  view-transition-name: site-header;
   height: var(--nav-height);
   border-bottom: 1px solid var(--color-border);
   background: color-mix(in srgb, var(--color-background) 88%, transparent);
@@ -229,6 +231,7 @@ button {
 .page-shell {
   position: relative;
   z-index: 1;
+  view-transition-name: page-content;
   width: min(100% - 48px, var(--content-width));
   min-height: calc(100vh - var(--nav-height));
   margin: 0 auto;
@@ -530,12 +533,35 @@ button {
   transform: translate(2px, -2px);
 }
 
-::view-transition-old(root) {
-  animation: 100ms ease-in both page-blur-out;
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
 }
 
-::view-transition-new(root) {
-  animation: 140ms ease-out 90ms both page-blur-in;
+::view-transition-group(site-header) {
+  z-index: 10;
+  animation: none;
+}
+
+::view-transition-group(ambient-bubbles) {
+  z-index: 0;
+  animation: none;
+}
+
+::view-transition-old(site-header) {
+  display: none;
+}
+
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+::view-transition-old(page-content) {
+  animation: 60ms ease-in both page-blur-out;
+}
+
+::view-transition-new(page-content) {
+  animation: 90ms ease-out 45ms both page-blur-in;
 }
 
 @keyframes page-blur-out {
@@ -607,8 +633,8 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
+  ::view-transition-old(page-content),
+  ::view-transition-new(page-content) {
     animation: none !important;
   }
 
