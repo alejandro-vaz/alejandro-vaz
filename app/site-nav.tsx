@@ -41,8 +41,12 @@ export default function SiteNav() {
         )}
 
         <div className="site-links">
-          {pages.map(({ href, label }) =>
-            pathname === href || pathname.startsWith(`${href}/`) ? (
+          {pages.map(({ href, label }) => {
+            const isCurrentPage =
+              pathname === href ||
+              (href !== "/blog" && pathname.startsWith(`${href}/`));
+
+            return isCurrentPage ? (
               <span
                 key={href}
                 className="site-link-current"
@@ -62,8 +66,8 @@ export default function SiteNav() {
               >
                 {label}
               </Link>
-            ),
-          )}
+            );
+          })}
         </div>
       </nav>
     </header>

@@ -553,7 +553,7 @@ button {
 
 .blog-content:has(.blog-article-heading) {
   max-width: 900px;
-  padding: 0.6rem clamp(1.25rem, 5vw, 3.25rem) 4rem;
+  padding: 1.8rem clamp(1.25rem, 5vw, 3.25rem) 4rem;
   border-right: 1px solid color-mix(in srgb, var(--color-accent) 25%, var(--color-border));
   border-left: 1px solid color-mix(in srgb, var(--color-accent) 25%, var(--color-border));
   background: rgb(0 0 0 / 18%);
@@ -789,6 +789,13 @@ button {
   margin: 2rem 0;
   border: 0;
   border-top: 1px solid var(--color-border);
+}
+
+.blog-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
 }
 
 .blog-content .blog-directory-card {
