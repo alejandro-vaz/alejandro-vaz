@@ -2,11 +2,19 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 type Theme = "dark" | "light";
 
+const pages = [
+  { href: "/maintain", label: "Maintain" },
+  { href: "/migrate", label: "Migrate" },
+  { href: "/courses", label: "Courses" },
+] as const;
+
 export default function SiteNav() {
   const [theme, setTheme] = useState<Theme>("dark");
+  const pathname = usePathname();
 
   useEffect(() => {
     const savedTheme = window.localStorage.getItem("site-theme");
@@ -36,10 +44,22 @@ export default function SiteNav() {
         </Link>
 
         <div className="site-links">
-          <Link href="/">Home</Link>
-          <Link href="/maintain">Maintain</Link>
-          <Link href="/migrate">Migrate</Link>
-          <Link href="/courses">Courses</Link>
+          {pages.map(({ href, label }) =>
+            pathname === href ? (
+              <span
+                key={href}
+                className="site-link-current"
+                aria-current="page"
+                aria-disabled="true"
+              >
+                {label}
+              </span>
+            ) : (
+              <Link key={href} href={href}>
+                {label}
+              </Link>
+            ),
+          )}
         </div>
 
         <button
