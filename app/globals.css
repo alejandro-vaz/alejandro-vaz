@@ -73,72 +73,82 @@ button {
   inset: 0;
   display: block;
   overflow: hidden;
-  border: 1px solid rgb(220 247 232 / 12%);
+  border: 1px solid rgb(220 247 232 / 6%);
   border-radius: 50%;
   background:
-    radial-gradient(circle at 29% 24%, rgb(245 255 248 / 17%), transparent 22%),
-    radial-gradient(ellipse at 68% 32%, rgb(139 207 155 / 10%), transparent 43%),
-    radial-gradient(ellipse at 35% 72%, rgb(119 177 202 / 9%), transparent 46%),
-    radial-gradient(circle at 66% 71%, rgb(181 138 201 / 8%), transparent 42%),
-    radial-gradient(circle, transparent 62%, rgb(221 247 234 / 13%) 64%, rgb(139 207 155 / 4%) 68%, transparent 72%);
+    radial-gradient(circle at 29% 24%, rgb(245 255 248 / 8%), transparent 22%),
+    radial-gradient(ellipse at 68% 32%, rgb(139 207 155 / 5%), transparent 43%),
+    radial-gradient(ellipse at 35% 72%, rgb(119 177 202 / 4%), transparent 46%),
+    radial-gradient(circle at 66% 71%, rgb(181 138 201 / 4%), transparent 42%),
+    radial-gradient(circle, transparent 62%, rgb(221 247 234 / 7%) 64%, rgb(139 207 155 / 2%) 68%, transparent 72%);
   box-shadow:
-    inset 10px 12px 28px rgb(139 207 155 / 5%),
-    inset -12px -10px 30px rgb(106 159 181 / 6%),
-    0 0 60px rgb(139 207 155 / 3%);
-  animation: bubble-drift 28s ease-in-out infinite;
+    inset 10px 12px 28px rgb(139 207 155 / 2%),
+    inset -12px -10px 30px rgb(106 159 181 / 3%),
+    0 0 60px rgb(139 207 155 / 1.5%);
+  opacity: 0.14;
+  animation: bubble-rise 32s linear infinite;
 }
 
 .ambient-bubble-one {
-  top: 8%;
+  bottom: -22vh;
   left: 4%;
   width: clamp(190px, 28vw, 370px);
   transform: translate3d(var(--cursor-x-far), var(--cursor-y-far), 0);
 }
 
 .ambient-bubble-two {
-  top: 18%;
   right: 12%;
+  bottom: -20vh;
   width: clamp(112px, 14vw, 184px);
   transform: translate3d(var(--cursor-x-near), var(--cursor-y-near), 0);
 }
 
 .ambient-bubble-three {
   right: 2%;
-  bottom: 8%;
+  bottom: -26vh;
   width: clamp(210px, 25vw, 330px);
   transform: translate3d(var(--cursor-x-mid), var(--cursor-y-mid), 0);
 }
 
 .ambient-bubble-four {
-  bottom: 18%;
+  bottom: -18vh;
   left: 43%;
   width: clamp(72px, 9vw, 120px);
   transform: translate3d(var(--cursor-x-near), var(--cursor-y-near), 0);
 }
 
 .ambient-bubble-two .ambient-bubble-visual {
-  animation-delay: -9s;
-  animation-duration: 33s;
+  animation-delay: -13s;
+  animation-duration: 28s;
 }
 
 .ambient-bubble-three .ambient-bubble-visual {
-  animation-delay: -17s;
-  animation-duration: 38s;
+  animation-delay: -23s;
+  animation-duration: 36s;
 }
 
 .ambient-bubble-four .ambient-bubble-visual {
-  animation-delay: -5s;
+  animation-delay: -7s;
   animation-duration: 24s;
 }
 
-@keyframes bubble-drift {
-  0%,
-  100% {
-    transform: translateY(0) scale(0.99);
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(0) scale(0.78);
+    opacity: 0;
   }
 
-  50% {
-    transform: translateY(-12px) scale(1.02);
+  8% {
+    opacity: 0.2;
+  }
+
+  88% {
+    opacity: 0.2;
+  }
+
+  100% {
+    transform: translateY(-135vh) scale(1.04);
+    opacity: 0;
   }
 }
 
