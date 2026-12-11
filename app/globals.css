@@ -105,6 +105,31 @@ button {
   transition: background-color 180ms ease, color 180ms ease;
 }
 
+.site-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 30px);
+}
+
+.site-links a {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.site-links a:hover,
+.site-links a:focus-visible {
+  color: var(--color-accent);
+}
+
+.site-links a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
 .theme-toggle {
   display: grid;
   width: 38px;
@@ -272,6 +297,20 @@ button {
   .site-nav,
   .page-shell {
     width: calc(100% - 32px);
+  }
+}
+
+@media (max-width: 640px) {
+  .site-brand > span:last-child {
+    display: none;
+  }
+
+  .site-links {
+    gap: 12px;
+  }
+
+  .site-links a {
+    font-size: 11px;
   }
 }
 

@@ -35,6 +35,13 @@ export default function SiteNav() {
           <span>Alejandro Vaz</span>
         </Link>
 
+        <div className="site-links">
+          <Link href="/">Home</Link>
+          <Link href="/maintain">Maintain</Link>
+          <Link href="/migrate">Migrate</Link>
+          <Link href="/courses">Courses</Link>
+        </div>
+
         <button
           className="theme-toggle"
           type="button"
