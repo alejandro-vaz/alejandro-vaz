@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
+import BubbleBackground from "./bubble-background";
 import SiteNav from "./site-nav";
 import "./globals.css";
 
@@ -22,6 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={spaceGrotesk.variable}>
       <body>
+        <BubbleBackground />
         <SiteNav />
         {children}
       </body>
