@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 const pages = [
   { href: "/maintain", label: "Maintain" },
   { href: "/migrate", label: "Migrate" },
-  { href: "/courses", label: "Courses" },
+  { href: "/learn-rust", label: "Learn Rust" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
