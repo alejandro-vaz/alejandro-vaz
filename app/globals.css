@@ -276,6 +276,10 @@ button {
   white-space: nowrap;
 }
 
+.hero-title strong {
+  padding-block: 0;
+}
+
 .hero-portrait {
   position: relative;
   width: min(100%, 410px);
