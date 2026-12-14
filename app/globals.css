@@ -290,7 +290,7 @@ button {
   font-size: clamp(3rem, 8vw, 7rem);
   font-weight: 600;
   letter-spacing: -0.08em;
-  line-height: 0.98;
+  line-height: 1.12;
   text-align: center;
   text-wrap: balance;
 }
