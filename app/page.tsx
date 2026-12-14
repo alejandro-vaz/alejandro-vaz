@@ -134,7 +134,7 @@ export default function Home() {
             <a className="testimonial-name" href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
               Gaurav Pawar
             </a>
-            <span className="testimonial-role">Open source maintainer · smallvec</span>
+            <span className="testimonial-role">Open Source Maintainer · SmallVec</span>
           </figcaption>
         </figure>
       </section>

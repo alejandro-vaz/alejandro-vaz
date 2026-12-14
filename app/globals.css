@@ -477,8 +477,13 @@ button {
 }
 
 .about-copy strong {
-  color: var(--color-accent);
-  font-weight: 600;
+  padding: 0.04em 0.22em 0.08em;
+  border-radius: 0.22em;
+  background: color-mix(in srgb, var(--color-accent) 22%, transparent);
+  color: var(--color-foreground);
+  font-weight: 650;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 .testimonial-section {
