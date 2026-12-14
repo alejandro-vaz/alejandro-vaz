@@ -1,22 +1,22 @@
 const benefits = [
   {
-    number: "01",
+    number: "1.",
     category: "INFRASTRUCTURE",
-    title: "More work per machine.",
+    title: "Less Machines Required.",
     description:
-      "For CPU-bound services, Rust’s native performance can increase throughput per machine and help keep infrastructure costs predictable as demand grows.",
+      "For CPU-bound services, Rust’s native performance can increase throughput per machine and help keep infrastructure costs predictably lower as demand grows.",
   },
   {
-    number: "02",
+    number: "2.",
     category: "RELIABILITY",
-    title: "Fewer memory-safety risks.",
+    title: "Fewer Safety Risks.",
     description:
       "Rust prevents many memory errors at compile time in safe code, reducing a major source of crashes and security vulnerabilities.",
   },
   {
-    number: "03",
-    category: "LONG-TERM CHANGE",
-    title: "Change critical systems with confidence.",
+    number: "3.",
+    category: "EXTENSIBILITY",
+    title: "Add Features and Subsystems Reliably.",
     description:
       "Ownership and explicit types make important assumptions visible, helping teams evolve core services with less regression risk.",
   },
@@ -34,7 +34,7 @@ export default function RustBenefits() {
         </div>
         <p className="rust-intro">
           A systems language is a long-term business decision. Rust helps teams
-          control operating costs, production risk, and the cost of change.
+          reduce operating costs, production risk, and the cost of change.
         </p>
       </header>
 
