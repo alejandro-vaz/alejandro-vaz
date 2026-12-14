@@ -67,7 +67,7 @@ export default function Home() {
               <span className="about-label">RESEARCH</span>
               <h3>Programming Language Researcher</h3>
               <p>
-                I’m an <strong>compiler theory author on arXiv</strong>, researching and spreading technical knowledge.
+                I'm a <strong>compiler theory author on arXiv</strong>, researching and spreading technical knowledge.
               </p>
             </div>
           </article>

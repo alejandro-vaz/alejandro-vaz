@@ -476,14 +476,20 @@ button {
   line-height: 1.75;
 }
 
-.about-copy strong {
+strong {
   padding: 0.04em 0.22em 0.08em;
   border-radius: 0.22em;
-  background: color-mix(in srgb, var(--color-accent) 22%, transparent);
+  background-color: color-mix(in srgb, var(--color-accent) 22%, transparent);
   color: var(--color-foreground);
   font-weight: 650;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+  transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+
+strong:hover {
+  background-color: color-mix(in srgb, var(--color-accent) 38%, transparent);
+  box-shadow: 0 0 0.65em color-mix(in srgb, var(--color-accent) 22%, transparent);
 }
 
 .testimonial-section {
