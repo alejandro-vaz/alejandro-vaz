@@ -237,7 +237,7 @@ button {
 .hero-section {
   display: grid;
   min-height: calc(100svh - var(--nav-height));
-  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.8fr);
+  grid-template-columns: minmax(300px, 0.8fr) minmax(0, 1.35fr);
   align-items: center;
   gap: clamp(32px, 6vw, 88px);
 }
@@ -245,6 +245,7 @@ button {
 .hero-copy {
   position: relative;
   z-index: 0;
+  grid-column: 2;
   min-width: 0;
 }
 
@@ -267,7 +268,7 @@ button {
   font-weight: 650;
   letter-spacing: -0.075em;
   line-height: 1.12;
-  transform: rotate(-1.6deg);
+  transform: rotate(1.6deg);
   transform-origin: left center;
 }
 
@@ -282,9 +283,10 @@ button {
 
 .hero-portrait {
   position: relative;
+  grid-column: 1;
   width: min(100%, 410px);
   aspect-ratio: 1;
-  justify-self: end;
+  justify-self: start;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--color-accent) 60%, transparent);
   border-radius: 50%;
@@ -770,7 +772,17 @@ strong:hover {
     padding: 4rem 0 3rem;
   }
 
+  .hero-copy,
   .hero-portrait {
+    grid-column: 1;
+  }
+
+  .hero-copy {
+    grid-row: 2;
+  }
+
+  .hero-portrait {
+    grid-row: 1;
     width: clamp(240px, 70vw, 360px);
     justify-self: center;
   }
