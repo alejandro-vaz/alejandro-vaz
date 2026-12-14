@@ -498,86 +498,70 @@ strong:hover {
   padding-block: var(--section-space);
 }
 
-.rust-title {
-  max-width: 960px;
-  margin: 0 auto clamp(1.75rem, 4vw, 2.75rem);
-  color: var(--color-foreground);
-  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
-  font-weight: 600;
-  letter-spacing: -0.07em;
-  line-height: 1.1;
-}
-
-.rust-carousel {
-  overflow: hidden;
-  max-width: 960px;
-  margin: 0 auto;
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
-  background: linear-gradient(105deg, color-mix(in srgb, var(--color-surface) 82%, transparent), transparent 82%);
-}
-
-.rust-benefit-slide {
-  display: flex;
-  min-height: 190px;
-  align-items: center;
-  gap: clamp(1.25rem, 4vw, 3rem);
-  padding: clamp(1.75rem, 5vw, 3.25rem) clamp(1.25rem, 4vw, 2.5rem);
-}
-
-.rust-benefit-slide-forward {
-  animation: rust-benefit-enter-forward 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.rust-benefit-slide-backward {
-  animation: rust-benefit-enter-backward 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.rust-benefit-dot {
-  flex: 0 0 16px;
-  width: 16px;
-  height: 16px;
-  border: 1px solid color-mix(in srgb, var(--color-accent) 70%, transparent);
-  border-radius: 50%;
-  background: var(--color-accent);
-  box-shadow: 0 0 28px color-mix(in srgb, var(--color-accent) 42%, transparent);
-}
-
-.rust-benefit-copy {
+.rust-heading {
   display: grid;
-  width: 100%;
-  grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: clamp(1rem, 4vw, 3.5rem);
+  max-width: 1080px;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.72fr);
+  align-items: end;
+  gap: clamp(2rem, 6vw, 6rem);
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
 }
 
-.rust-benefit-copy h3 {
+.rust-eyebrow {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: var(--color-accent);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+}
+
+.rust-title {
   margin: 0;
   color: var(--color-foreground);
-  font-size: clamp(1.5rem, 3.4vw, 2.5rem);
+  font-size: clamp(2.7rem, 5.2vw, 4rem);
   font-weight: 600;
-  letter-spacing: -0.06em;
-  line-height: 1.1;
+  letter-spacing: -0.075em;
+  line-height: 1;
 }
 
-.rust-benefit-copy p {
+.rust-intro {
   max-width: 440px;
-  margin: 0;
+  margin: 0 0 0.2rem;
   color: var(--color-muted);
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  line-height: 1.6;
+  font-size: clamp(1rem, 1.7vw, 1.15rem);
+  line-height: 1.7;
 }
 
-.rust-carousel-controls {
+.rust-benefit-grid {
+  display: grid;
+  max-width: 1080px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 auto;
+}
+
+.rust-benefit-card {
+  position: relative;
+  min-width: 0;
+  padding: 1.5rem clamp(1.15rem, 2.2vw, 2rem) 1rem;
+  border-top: 1px solid color-mix(in srgb, var(--color-accent) 42%, var(--color-border));
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--color-surface) 75%, transparent), transparent 78%);
+}
+
+.rust-benefit-card + .rust-benefit-card {
+  border-left: 1px solid var(--color-border);
+}
+
+.rust-benefit-meta {
   display: flex;
-  min-height: 58px;
   align-items: center;
   justify-content: space-between;
-  padding: 0 clamp(1.25rem, 4vw, 2.5rem);
-  border-top: 1px solid var(--color-border);
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
 }
 
-.rust-carousel-count {
+.rust-benefit-number {
   color: var(--color-accent);
   font-size: 0.8rem;
   font-variant-numeric: tabular-nums;
@@ -585,62 +569,30 @@ strong:hover {
   letter-spacing: 0.08em;
 }
 
-.rust-carousel-count span {
+.rust-benefit-category {
   color: var(--color-muted);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-align: right;
 }
 
-.rust-carousel-buttons {
-  display: flex;
-  gap: 0.55rem;
-}
-
-.rust-carousel-button {
-  display: grid;
-  width: 40px;
-  height: 40px;
-  place-items: center;
-  border: 1px solid var(--color-border);
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--color-surface) 76%, transparent);
+.rust-benefit-card h3 {
+  max-width: 17ch;
+  margin: 0;
   color: var(--color-foreground);
-  cursor: pointer;
-  font-size: 1.15rem;
-  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+  font-size: clamp(1.25rem, 2.1vw, 1.75rem);
+  font-weight: 550;
+  letter-spacing: -0.055em;
+  line-height: 1.16;
 }
 
-.rust-carousel-button:hover {
-  border-color: color-mix(in srgb, var(--color-accent) 56%, var(--color-border));
-  background: color-mix(in srgb, var(--color-accent) 16%, var(--color-surface));
-  color: var(--color-accent);
-}
-
-.rust-carousel-button:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 3px;
-}
-
-@keyframes rust-benefit-enter-forward {
-  from {
-    opacity: 0;
-    transform: translateX(24px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes rust-benefit-enter-backward {
-  from {
-    opacity: 0;
-    transform: translateX(-24px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.rust-benefit-card p {
+  max-width: 34ch;
+  margin: 0.8rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.94rem;
+  line-height: 1.7;
 }
 
 .testimonial-section {
@@ -963,14 +915,6 @@ strong:hover {
     font-size: 0.58rem;
   }
 
-  .rust-benefit-slide {
-    min-height: 170px;
-  }
-
-  .rust-benefit-copy {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.8rem;
-  }
 }
 
 @media (max-width: 820px) {
@@ -978,6 +922,11 @@ strong:hover {
     grid-template-columns: minmax(0, 1fr);
     align-content: center;
     gap: 2.5rem;
+  }
+
+  .rust-heading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
   }
 }
 
@@ -996,6 +945,20 @@ strong:hover {
 }
 
 @media (max-width: 640px) {
+  .rust-benefit-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rust-benefit-card + .rust-benefit-card {
+    padding-top: 1.5rem;
+    border-top-color: var(--color-border);
+    border-left: 0;
+  }
+
+  .rust-benefit-meta {
+    margin-bottom: 1.5rem;
+  }
+
   .migration-page {
     width: calc(100% - 32px);
   }
@@ -1017,10 +980,6 @@ strong:hover {
   .ambient-bubbles {
     animation: none !important;
     transition: none !important;
-  }
-
-  .rust-benefit-slide {
-    animation: none !important;
   }
 
   *,
