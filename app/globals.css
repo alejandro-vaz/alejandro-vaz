@@ -270,7 +270,7 @@ button {
 
 .migration-hero::before {
   position: absolute;
-  z-index: -1;
+  z-index: 0;
   inset: -5rem -8vw 15%;
   background:
     radial-gradient(ellipse at 24% 30%, rgb(139 207 155 / 25%), transparent 38%),
@@ -282,6 +282,8 @@ button {
 }
 
 .migration-title {
+  position: relative;
+  z-index: 1;
   max-width: min(100%, 1100px);
   margin: 0;
   color: var(--color-foreground);
@@ -296,6 +298,10 @@ button {
 .migration-title-line {
   display: block;
   text-wrap: balance;
+}
+
+.migration-title strong {
+  padding-block: 0;
 }
 
 .hero-copy {
