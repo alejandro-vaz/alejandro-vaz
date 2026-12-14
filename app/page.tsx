@@ -49,8 +49,8 @@ export default function Home() {
               <span className="about-label">ECOSYSTEM IMPACT</span>
               <h3>Maintainer of SmallVec</h3>
               <p>
-                SmallVec has <strong>1.6B downloads</strong>,{" "}
-                <strong>170K dependents</strong>, and ranks as the{" "}
+                SmallVec has 1.6B downloads,{" "}
+                170K dependents, and ranks as the{" "}
                 <strong>30th most used crate in the Rust ecosystem</strong>.
               </p>
             </div>
@@ -83,7 +83,7 @@ export default function Home() {
               <span className="about-label">HOW I WORK</span>
               <h3>Hands-on, Human, Hard Work.</h3>
               <p>
-                <strong>I work directly</strong> as a human being on your problems. Not someone subcontracted, not a random LLM, not casually. I put my heart into the work I do to get you your desired goal.
+                <strong>I work directly</strong> as a human being on your problems. Not someone subcontracted, not a random LLM, not casually. <strong>I put my heart into the work I do to get you your desired goal.</strong>
               </p>
             </div>
           </article>
@@ -109,7 +109,6 @@ export default function Home() {
 
       <section className="testimonial-section" aria-labelledby="testimonial-title">
         <header className="testimonial-heading">
-          <span className="testimonial-eyebrow">TESTIMONIAL</span>
           <h2 className="testimonial-title" id="testimonial-title">
             What people I’ve worked with say.
           </h2>
@@ -121,13 +120,13 @@ export default function Home() {
             <p>
               Alejandro has been a great dev, working with him has taught me many things.
               While we maintained smallvec, he was always proactive, and especially with his
-              vision that has greatly increased smallvec usage and also as a co-maintainer, I
+              vision that has greatly <strong>increased smallvec usage</strong> and also as a co-maintainer, I
               believe the v2 releases success is mainly due to that.
             </p>
             <p>
-              He is a great partner who can think long term and his engineering skills are
-              top tier. An understatement, that he can take really direct a product to
-              success purely due to his skills and leadership.
+              He is a great partner who <strong>can think long term</strong> and his engineering skills are
+              top tier. An understatement, that <strong>he can take really direct a product to
+              success purely due to his skills and leadership.</strong>
             </p>
           </blockquote>
           <figcaption className="testimonial-attribution">
