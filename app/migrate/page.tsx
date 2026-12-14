@@ -24,9 +24,9 @@ export default function Migrate() {
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">01</span>
             <div>
-              <h3>Discovery call</h3>
+              <h3>Discovery Call</h3>
               <p>
-                You explain the problem in detail. We discuss how I can help
+                You <strong>explain the problem in detail.</strong> We discuss how I can help
                 solve it, and I’m happy to sign an NDA if needed.
               </p>
             </div>
@@ -34,9 +34,9 @@ export default function Migrate() {
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">02</span>
             <div>
-              <h3>Repository and scope review</h3>
+              <h3>Repository and Scope Review</h3>
               <p>
-                I review the repository and migration scope to shape a plan
+                I <strong>review the repository</strong> and migration scope to shape a plan
                 around your actual codebase.
               </p>
             </div>
@@ -44,18 +44,18 @@ export default function Migrate() {
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">03</span>
             <div>
-              <h3>Idiomatic, safe Rust</h3>
+              <h3>Idiomatic, Safe Rust</h3>
               <p>
-                I carry out the agreed migration into idiomatic, safe Rust.
+                I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust.
               </p>
             </div>
           </li>
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">04</span>
             <div>
-              <h3>Team training</h3>
+              <h3>Team Training</h3>
               <p>
-                I train your team to understand, maintain, and extend the
+                <strong>I train your team</strong> to understand, maintain, and extend the
                 codebase after I’m gone.
               </p>
             </div>
