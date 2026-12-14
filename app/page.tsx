@@ -1,4 +1,5 @@
 import Image from "next/image";
+import RustBenefits from "./rust-benefits";
 
 export default function Home() {
   return (
@@ -97,46 +98,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="rust-section" aria-labelledby="rust-title">
-        <h2 className="rust-title" id="rust-title">Why Rust?</h2>
-        <ul className="rust-benefits">
-          <li>
-            <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="m16 3 10 4v8c0 7-4 11-10 14C10 26 6 22 6 15V7l10-4Z" />
-              <path d="m11 16 3 3 7-7" />
-            </svg>
-            <span>Memory safety</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="m18 3-12 16h9l-1 10L26 13h-9l1-10Z" />
-            </svg>
-            <span>Speed</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="m11 8-8 8 8 8m10-16 8 8-8 8m-2-19-6 22" />
-            </svg>
-            <span>Idiomatic coding</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="3" y="4" width="11" height="10" rx="2" />
-              <rect x="18" y="4" width="11" height="10" rx="2" />
-              <rect x="10.5" y="18" width="11" height="10" rx="2" />
-              <path d="M8.5 14v2h15v-2m-7.5 2v2" />
-            </svg>
-            <span>Modularity</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M27 5C16 5 7 11 6 21c-.5 4 2.5 7 6.5 6C23 25 28 16 27 5Z" />
-              <path d="M5 28 20 13m-8 8-1-6m7 0 6 1" />
-            </svg>
-            <span>Low overhead</span>
-          </li>
-        </ul>
-      </section>
+      <RustBenefits />
 
       <section className="testimonial-section" aria-labelledby="testimonial-title">
         <header className="testimonial-heading">
