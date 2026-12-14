@@ -8,17 +8,7 @@ export default function Home() {
           <h1 className="hero-title" id="hero-title">
             <span className="hero-title-line">Fast and</span>
             <span className="hero-title-line">
-              <button
-                className="hero-human-trigger"
-                type="button"
-                aria-describedby="human-tooltip"
-                aria-label="human"
-              >
-                human
-                <span className="hero-tooltip" id="human-tooltip" role="tooltip">
-                  human-powered, from a human being to human beings
-                </span>
-              </button>
+              <strong>human</strong>
             </span>
             <span className="hero-title-line">Rust consulting</span>
           </h1>
