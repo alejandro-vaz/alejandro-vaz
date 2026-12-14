@@ -26,8 +26,8 @@ export default function Migrate() {
             <div>
               <h3>Discovery Call</h3>
               <p>
-                You <strong>explain the problem in detail.</strong> We discuss how I can help
-                solve it, and I’m happy to sign an NDA if needed.
+                You <strong>explain all the problems in detail.</strong> We discuss how I can help
+                solve them, signing a Non-Disclosure Agreement if needed.
               </p>
             </div>
           </li>
@@ -46,7 +46,7 @@ export default function Migrate() {
             <div>
               <h3>Idiomatic, Safe Rust</h3>
               <p>
-                I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust.
+                I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust; and unblock any other limitations you would have encountered on the way.
               </p>
             </div>
           </li>
