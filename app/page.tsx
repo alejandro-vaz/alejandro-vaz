@@ -87,7 +87,7 @@ export default function Home() {
             </span>
             <div className="about-copy">
               <span className="about-label">WHAT I DO</span>
-              <h3>Teach, maintain, and migrate Rust</h3>
+              <h3>Teach, Maintain, and Migrate Rust</h3>
               <p>
                 I <strong>teach teams and individuals to use Rust well</strong>, <strong>maintain Rust</strong> projects, and
                 guide <strong>migrations into Rust</strong>, to cover all your needs regarding your codebase.
