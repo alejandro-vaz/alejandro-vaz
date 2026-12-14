@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { usePageNavigation } from "./page-transition";
 
 const pages = [
   { href: "/learn", label: "Learn" },
@@ -13,7 +12,6 @@ const pages = [
 
 export default function SiteNav() {
   const pathname = usePathname();
-  const navigate = usePageNavigation();
 
   return (
     <header className="site-header">
@@ -27,14 +25,7 @@ export default function SiteNav() {
             Alejandro Vaz
           </span>
         ) : (
-          <Link
-            className="site-brand"
-            href="/"
-            onNavigate={(event) => {
-              event.preventDefault();
-              navigate("/");
-            }}
-          >
+          <Link className="site-brand" href="/">
             Alejandro Vaz
           </Link>
         )}
@@ -54,14 +45,7 @@ export default function SiteNav() {
                 {label}
               </span>
             ) : (
-              <Link
-                key={href}
-                href={href}
-                onNavigate={(event) => {
-                  event.preventDefault();
-                  navigate(href);
-                }}
-              >
+              <Link key={href} href={href}>
                 {label}
               </Link>
             );

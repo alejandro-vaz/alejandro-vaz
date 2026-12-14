@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import BubbleBackground from "./bubble-background";
-import { PageTransitionContent, PageTransitionProvider } from "./page-transition";
 import SiteNav from "./site-nav";
 import "./globals.css";
 
@@ -25,10 +24,8 @@ export default function RootLayout({
     <html lang="en" className={spaceGrotesk.variable}>
       <body>
         <BubbleBackground />
-        <PageTransitionProvider>
-          <SiteNav />
-          <PageTransitionContent>{children}</PageTransitionContent>
-        </PageTransitionProvider>
+        <SiteNav />
+        {children}
       </body>
     </html>
   );

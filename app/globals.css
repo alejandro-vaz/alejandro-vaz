@@ -541,16 +541,6 @@ button {
 }
 
 
-.page-transition-content {
-  transition: opacity 70ms ease, filter 70ms ease;
-}
-
-.page-transition-content[data-transition="exiting"],
-.page-transition-content[data-transition="entering"] {
-  filter: blur(32px);
-  opacity: 0;
-}
-
 @media (max-width: 560px) {
   .site-nav,
   .page-shell {
