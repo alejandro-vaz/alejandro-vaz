@@ -236,6 +236,14 @@ button {
   margin: 0 auto;
 }
 
+.migration-page {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 48px, var(--content-width));
+  min-height: calc(100svh - var(--nav-height));
+  margin: 0 auto;
+}
+
 .about-section,
 .rust-section,
 .testimonial-section,
@@ -249,6 +257,48 @@ button {
   grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.8fr);
   align-items: center;
   gap: clamp(32px, 6vw, 88px);
+}
+
+.migration-hero {
+  position: relative;
+  display: grid;
+  min-height: calc(100svh - var(--nav-height));
+  place-items: center;
+  isolation: isolate;
+}
+
+.migration-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: -5rem -8vw;
+  background:
+    radial-gradient(ellipse at 24% 30%, rgb(139 207 155 / 25%), transparent 38%),
+    radial-gradient(ellipse at 76% 34%, rgb(82 147 130 / 25%), transparent 34%),
+    radial-gradient(ellipse at 62% 76%, rgb(93 135 170 / 22%), transparent 38%),
+    radial-gradient(ellipse at 32% 80%, rgb(77 118 85 / 23%), transparent 34%);
+  content: "";
+  filter: blur(42px) saturate(115%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.migration-title {
+  max-width: 100%;
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(2.25rem, 6vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.075em;
+  line-height: 1.05;
+  text-align: center;
+  text-wrap: balance;
+  white-space: nowrap;
+}
+
+.migration-title strong {
+  padding: 0;
+  background: none;
+  color: var(--color-accent);
 }
 
 .hero-copy {
@@ -939,6 +989,17 @@ strong:hover {
   .hero-portrait {
     width: clamp(240px, 70vw, 360px);
     justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .migration-page {
+    width: calc(100% - 32px);
+  }
+
+  .migration-title {
+    font-size: clamp(2.25rem, 9.5vw, 3.75rem);
+    white-space: normal;
   }
 }
 
