@@ -131,12 +131,10 @@ export default function Home() {
             </p>
           </blockquote>
           <figcaption className="testimonial-attribution">
-            <div className="testimonial-author">
-              <a href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
-                Gaurav Pawar
-              </a>
-              <span>Open Source Maintainer · Smallvec</span>
-            </div>
+            <a className="testimonial-name" href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
+              Gaurav Pawar
+            </a>
+            <span className="testimonial-role">Open source maintainer · smallvec</span>
           </figcaption>
         </figure>
       </section>

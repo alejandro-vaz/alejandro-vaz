@@ -546,21 +546,16 @@ button {
 }
 
 .testimonial-attribution {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.5rem;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1rem;
   margin-top: clamp(1.8rem, 4vw, 2.5rem);
   padding-top: 1.5rem;
   border-top: 1px solid var(--color-border);
 }
 
-.testimonial-author {
-  display: grid;
-  gap: 0.35rem;
-}
-
-.testimonial-author a {
+.testimonial-name {
   width: fit-content;
   color: var(--color-foreground);
   font-size: 1.05rem;
@@ -569,15 +564,17 @@ button {
   text-underline-offset: 0.2em;
 }
 
-.testimonial-author a:hover,
-.testimonial-author a:focus-visible {
+.testimonial-name:hover,
+.testimonial-name:focus-visible {
   color: var(--color-accent);
 }
 
-.testimonial-author span {
+.testimonial-role {
+  justify-self: end;
   color: var(--color-muted);
   font-size: 0.82rem;
   line-height: 1.5;
+  text-align: right;
 }
 
 .contact-section {
