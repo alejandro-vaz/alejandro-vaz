@@ -7,7 +7,7 @@ export default function Migrate() {
         <h1 className="migration-title" id="migration-title">
           <span className="migration-title-line">Move your codebase</span>
           <span className="migration-title-line">
-            to <strong>Rust</strong>.
+            to <strong>Rust.</strong>
           </span>
         </h1>
       </section>

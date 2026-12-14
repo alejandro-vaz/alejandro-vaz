@@ -4,21 +4,21 @@ const benefits = [
     category: "INFRASTRUCTURE",
     title: "Less Machines Required.",
     description:
-      "For CPU-bound services, Rust’s native performance can increase throughput per machine and help keep infrastructure costs predictably lower as demand grows.",
+      "For CPU-bound services, Rust’s native performance can increase throughput per machine and help <strong>keep infrastructure costs predictably lower</strong> as demand grows.",
   },
   {
     number: "2.",
     category: "RELIABILITY",
     title: "Fewer Safety Risks.",
     description:
-      "Rust prevents many memory errors at compile time in safe code, reducing a major source of crashes and security vulnerabilities.",
+      "Rust <strong>prevents many memory errors at compile time</strong> in safe code, reducing a major source of crashes and security vulnerabilities.",
   },
   {
     number: "3.",
     category: "EXTENSIBILITY",
     title: "Add Features and Subsystems Reliably.",
     description:
-      "Ownership and explicit types make important assumptions visible, helping teams evolve core services with less regression risk.",
+      "Ownership and explicit types make important assumptions visible, helping teams evolve core services with <strong>less regression risk.</strong>",
   },
 ];
 
