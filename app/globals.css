@@ -481,6 +481,111 @@ button {
   font-weight: 600;
 }
 
+.testimonial-section {
+  padding: clamp(4rem, 9vw, 7.5rem) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonial-heading {
+  max-width: 760px;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+}
+
+.testimonial-eyebrow {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.15em;
+}
+
+.testimonial-title {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 1.1;
+}
+
+.testimonial-card {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, var(--color-border));
+  border-radius: 28px;
+  background:
+    radial-gradient(ellipse at 12% 0%, color-mix(in srgb, var(--color-accent) 9%, transparent), transparent 56%),
+    color-mix(in srgb, var(--color-surface) 72%, transparent);
+}
+
+.testimonial-mark {
+  display: block;
+  height: 3.6rem;
+  color: var(--color-accent);
+  font-family: Georgia, serif;
+  font-size: 6rem;
+  line-height: 1;
+  opacity: 0.75;
+}
+
+.testimonial-quote {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(1rem, 1.8vw, 1.18rem);
+  line-height: 1.8;
+}
+
+.testimonial-quote p {
+  margin: 0;
+}
+
+.testimonial-quote p + p {
+  margin-top: 1.2rem;
+}
+
+.testimonial-attribution {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: clamp(1.8rem, 4vw, 2.5rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonial-author,
+.testimonial-context {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.testimonial-author a {
+  width: fit-content;
+  color: var(--color-foreground);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+.testimonial-author a:hover,
+.testimonial-author a:focus-visible {
+  color: var(--color-accent);
+}
+
+.testimonial-author span,
+.testimonial-context {
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.testimonial-context {
+  text-align: right;
+}
+
 .contact-section {
   padding: clamp(3rem, 7vw, 5rem) 0;
   border-top: 1px solid var(--color-border);
@@ -705,6 +810,16 @@ button {
 
   .about-label {
     font-size: 0.58rem;
+  }
+
+  .testimonial-attribution {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .testimonial-context {
+    text-align: left;
   }
 }
 

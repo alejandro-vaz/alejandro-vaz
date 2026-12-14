@@ -107,6 +107,44 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="testimonial-section" aria-labelledby="testimonial-title">
+        <header className="testimonial-heading">
+          <span className="testimonial-eyebrow">TESTIMONIAL</span>
+          <h2 className="testimonial-title" id="testimonial-title">
+            What people I’ve worked with say.
+          </h2>
+        </header>
+
+        <figure className="testimonial-card">
+          <span className="testimonial-mark" aria-hidden="true">“</span>
+          <blockquote className="testimonial-quote">
+            <p>
+              Alejandro has been a great dev, working with him has taught me many things.
+              While we maintained smallvec, he was always proactive, and especially with his
+              vision that has greatly increased smallvec usage and also as a co-maintainer, I
+              believe the v2 releases success is mainly due to that.
+            </p>
+            <p>
+              He is a great partner who can think long term and his engineering skills are
+              top tier. An understatement, that he can take really direct a product to
+              success purely due to his skills and leadership.
+            </p>
+          </blockquote>
+          <figcaption className="testimonial-attribution">
+            <div className="testimonial-author">
+              <a href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
+                Gaurav Pawar
+              </a>
+              <span>Open source maintainer · smallvec</span>
+            </div>
+            <div className="testimonial-context">
+              <time dateTime="2026-12-13">December 13, 2026</time>
+              <span>Worked on the same team</span>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+
       <section className="contact-section" aria-labelledby="contact-title">
         <h2 className="contact-heading" id="contact-title">
           Talk to me
