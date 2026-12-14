@@ -37,17 +37,6 @@ export default function Home() {
       </section>
 
       <section className="about-section" aria-labelledby="about-title">
-        <header className="about-heading">
-          <span className="about-eyebrow">WHO I AM · WHY ME</span>
-          <h2 className="about-title" id="about-title">
-            Rust experience, built around people.
-          </h2>
-          <p className="about-intro">
-            I bring deep Rust ecosystem experience to practical engineering that works for
-            the people who use it.
-          </p>
-        </header>
-
         <div className="about-list">
           <article className="about-item">
             <span className="about-icon" aria-hidden="true">
@@ -58,9 +47,9 @@ export default function Home() {
             </span>
             <div className="about-copy">
               <span className="about-label">ECOSYSTEM IMPACT</span>
-              <h3>I maintain smallvec</h3>
+              <h3>Maintainer of SmallVec</h3>
               <p>
-                smallvec has <strong>1.6B downloads</strong>,{" "}
+                SmallVec has <strong>1.6B downloads</strong>,{" "}
                 <strong>170K dependents</strong>, and ranks as the{" "}
                 <strong>30th most used crate in the Rust ecosystem</strong>.
               </p>
@@ -76,10 +65,9 @@ export default function Home() {
             </span>
             <div className="about-copy">
               <span className="about-label">RESEARCH</span>
-              <h3>I bring research into engineering</h3>
+              <h3>Programming Language Researcher</h3>
               <p>
-                I’m an <strong>author on arXiv</strong>, bringing a research perspective to
-                the design and evolution of real software.
+                I’m an <strong>compiler theory author on arXiv</strong>, researching and spreading technical knowledge.
               </p>
             </div>
           </article>
@@ -93,10 +81,9 @@ export default function Home() {
             </span>
             <div className="about-copy">
               <span className="about-label">HOW I WORK</span>
-              <h3>Hands-on. Hard work. Human.</h3>
+              <h3>Hands-on, Human, Hard Work.</h3>
               <p>
-                I work directly in the code, put in the effort to solve hard problems, and
-                collaborate with the people who will live with the result.
+                <strong>I work directly</strong> as a human being on your problems. Not someone subcontracted, not a random LLM, not casually. I put my heart into the work I do to get you your desired goal.
               </p>
             </div>
           </article>
@@ -112,9 +99,8 @@ export default function Home() {
               <span className="about-label">WHAT I DO</span>
               <h3>Teach, maintain, and migrate Rust</h3>
               <p>
-                I <strong>teach teams to use Rust well</strong>, maintain Rust projects, and
-                guide <strong>migrations into Rust</strong>—adapting to the codebase and the
-                people behind it.
+                I <strong>teach teams and individuals to use Rust well</strong>, <strong>maintain Rust</strong> projects, and
+                guide <strong>migrations into Rust</strong>, to cover all your needs regarding your codebase.
               </p>
             </div>
           </article>

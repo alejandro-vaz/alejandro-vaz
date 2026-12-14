@@ -429,8 +429,8 @@ button {
 
 .about-icon {
   display: grid;
-  width: 80px;
-  height: 80px;
+  width: 92px;
+  height: 92px;
   place-items: center;
   border: 1px solid color-mix(in srgb, var(--color-accent) 24%, var(--color-border));
   border-radius: 24px;
@@ -446,8 +446,8 @@ button {
 }
 
 .about-icon svg {
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 52px;
 }
 
 .about-copy {
@@ -693,14 +693,14 @@ button {
   }
 
   .about-icon {
-    width: 56px;
-    height: 56px;
+    width: 64px;
+    height: 64px;
     border-radius: 18px;
   }
 
   .about-icon svg {
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: 40px;
   }
 
   .about-label {
