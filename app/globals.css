@@ -542,13 +542,12 @@ button {
 
 
 .page-transition-content {
-  transition: opacity 70ms ease, filter 70ms ease;
+  transition: filter 70ms ease;
 }
 
 .page-transition-content[data-transition="exiting"],
 .page-transition-content[data-transition="entering"] {
-  filter: blur(7px);
-  opacity: 0;
+  filter: blur(20px);
 }
 
 @media (max-width: 560px) {
