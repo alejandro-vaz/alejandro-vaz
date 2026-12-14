@@ -1,3 +1,5 @@
+import RustBenefits from "../rust-benefits";
+
 export default function Migrate() {
   return (
     <main className="migration-page">
@@ -6,6 +8,7 @@ export default function Migrate() {
           Move your codebase to <strong>Rust</strong>.
         </h1>
       </section>
+      <RustBenefits />
     </main>
   );
 }
