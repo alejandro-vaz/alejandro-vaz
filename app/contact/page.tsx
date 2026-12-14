@@ -58,7 +58,7 @@ export default function Contact() {
             </span>
             <span className="contact-method-copy">
               <span className="contact-method-label">LinkedIn</span>
-            <span className="contact-method-value">in/alejandro--vaz</span>
+              <span className="contact-method-value">linkedin.com/in/alejandro--vaz</span>
             </span>
             <span className="contact-method-arrow" aria-hidden="true">↗</span>
           </a>

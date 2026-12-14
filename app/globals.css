@@ -555,8 +555,7 @@ button {
   border-top: 1px solid var(--color-border);
 }
 
-.testimonial-author,
-.testimonial-context {
+.testimonial-author {
   display: grid;
   gap: 0.35rem;
 }
@@ -575,15 +574,10 @@ button {
   color: var(--color-accent);
 }
 
-.testimonial-author span,
-.testimonial-context {
+.testimonial-author span {
   color: var(--color-muted);
   font-size: 0.82rem;
   line-height: 1.5;
-}
-
-.testimonial-context {
-  text-align: right;
 }
 
 .contact-section {
@@ -812,15 +806,6 @@ button {
     font-size: 0.58rem;
   }
 
-  .testimonial-attribution {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .testimonial-context {
-    text-align: left;
-  }
 }
 
 @media (max-width: 820px) {

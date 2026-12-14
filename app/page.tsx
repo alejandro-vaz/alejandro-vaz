@@ -135,11 +135,7 @@ export default function Home() {
               <a href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
                 Gaurav Pawar
               </a>
-              <span>Open source maintainer · smallvec</span>
-            </div>
-            <div className="testimonial-context">
-              <time dateTime="2026-12-13">December 13, 2026</time>
-              <span>Worked on the same team</span>
+              <span>Open Source Maintainer · Smallvec</span>
             </div>
           </figcaption>
         </figure>
