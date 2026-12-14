@@ -62,6 +62,27 @@ export default function Migrate() {
           </li>
         </ol>
       </section>
+
+      <section className="migration-cta" aria-labelledby="migration-cta-title">
+        <div className="migration-cta-card">
+          <div className="migration-cta-copy">
+            <span className="migration-process-eyebrow">LET’S TALK</span>
+            <h2 id="migration-cta-title">Let’s talk about your migration.</h2>
+            <p>
+              Bring your codebase, constraints, and questions. We’ll talk through
+              the problem and possible next steps together.
+            </p>
+          </div>
+          <a
+            className="migration-cta-link"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Book an initial call <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
     </main>
   );
 }

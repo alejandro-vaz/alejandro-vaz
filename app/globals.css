@@ -251,6 +251,7 @@ button {
 .about-section,
 .rust-section,
 .migration-process,
+.migration-cta,
 .testimonial-section,
 .contact-section {
   border-top: 1px solid var(--color-border);
@@ -395,6 +396,75 @@ button {
   color: var(--color-muted);
   font-size: 0.9rem;
   line-height: 1.7;
+}
+
+.migration-cta {
+  padding-block: var(--section-space-compact);
+}
+
+.migration-cta-card {
+  display: flex;
+  max-width: 1080px;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(2rem, 5vw, 4rem);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 24%, var(--color-border));
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 0% 50%, color-mix(in srgb, var(--color-accent) 10%, transparent), transparent 58%),
+    color-mix(in srgb, var(--color-surface) 72%, transparent);
+}
+
+.migration-cta-copy {
+  max-width: 620px;
+}
+
+.migration-cta-copy h2 {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.08;
+}
+
+.migration-cta-copy p {
+  max-width: 550px;
+  margin: 0.8rem 0 0;
+  color: var(--color-muted);
+  font-size: clamp(0.98rem, 1.7vw, 1.08rem);
+  line-height: 1.7;
+}
+
+.migration-cta-link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 72%, transparent);
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: var(--color-accent-foreground);
+  font-size: 0.92rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.migration-cta-link:hover {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--color-accent) 88%, white);
+  box-shadow: 0 8px 26px color-mix(in srgb, var(--color-accent) 18%, transparent);
+}
+
+.migration-cta-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
 }
 
 .hero-copy {
@@ -1062,6 +1132,12 @@ strong:hover {
 }
 
 @media (max-width: 760px) {
+  .migration-cta-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
   .migration-timeline {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.75rem;
