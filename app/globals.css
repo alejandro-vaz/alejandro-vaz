@@ -322,14 +322,70 @@ button {
 }
 
 .migration-ferris {
-  position: relative;
-  z-index: 1;
   display: block;
   width: min(100%, 560px);
   height: auto;
-  justify-self: end;
   transform: rotate(8deg);
   filter: drop-shadow(0 22px 34px rgb(0 0 0 / 18%));
+}
+
+.migration-hero-art {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 560px);
+  justify-self: end;
+}
+
+.migration-snacks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.35rem, 1.1vw, 0.8rem);
+  margin: -1rem 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.migration-snack {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgb(237 242 237 / 24%);
+  border-radius: 50%;
+  box-shadow: 0 8px 18px rgb(0 0 0 / 24%), inset 0 1px rgb(255 255 255 / 28%);
+}
+
+.migration-snack img {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+}
+
+.migration-snack-python {
+  background: #3776ab;
+  transform: translateY(4px) rotate(-12deg);
+}
+
+.migration-snack-node {
+  background: #43853d;
+  transform: translateY(-3px) rotate(8deg);
+}
+
+.migration-snack-c {
+  background: #659ad2;
+  transform: translateY(5px) rotate(-6deg);
+}
+
+.migration-snack-cpp {
+  background: #00599c;
+  transform: translateY(-2px) rotate(10deg);
+}
+
+.migration-snack-shell {
+  background: #293e40;
+  transform: translateY(6px) rotate(-9deg);
 }
 
 .migration-title-line {
@@ -1186,7 +1242,20 @@ strong:hover {
 
   .migration-ferris {
     width: min(74vw, 380px);
-    justify-self: end;
+  }
+
+  .migration-hero-art {
+    width: min(100%, 420px);
+  }
+
+  .migration-snack {
+    width: 36px;
+    height: 36px;
+  }
+
+  .migration-snack img {
+    width: 17px;
+    height: 17px;
   }
 }
 
