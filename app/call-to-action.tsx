@@ -5,6 +5,8 @@ type CallToActionProps = {
   href: string;
   linkText: string;
   eyebrow?: string;
+  secondaryHref?: string;
+  secondaryText?: string;
 };
 
 export default function CallToAction({
@@ -14,6 +16,8 @@ export default function CallToAction({
   href,
   linkText,
   eyebrow = "LET’S TALK",
+  secondaryHref,
+  secondaryText,
 }: CallToActionProps) {
   return (
     <section className="migration-cta" aria-labelledby={titleId}>
@@ -23,9 +27,16 @@ export default function CallToAction({
           <h2 id={titleId}>{title}</h2>
           <p>{description}</p>
         </div>
-        <a className="migration-cta-link" href={href} target="_blank" rel="noreferrer">
-          {linkText} <span aria-hidden="true">↗</span>
-        </a>
+        <div className="migration-cta-actions">
+          <a className="migration-cta-link" href={href} target="_blank" rel="noreferrer">
+            {linkText} <span aria-hidden="true">↗</span>
+          </a>
+          {secondaryHref && secondaryText ? (
+            <a className="migration-cta-secondary" href={secondaryHref}>
+              {secondaryText}
+            </a>
+          ) : null}
+        </div>
       </div>
     </section>
   );

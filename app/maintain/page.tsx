@@ -68,6 +68,8 @@ export default function Maintain() {
         description="Call me to discuss how I can keep your Rust codebase reliable and well maintained."
         href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/maintenance"
         linkText="Book a call"
+        secondaryHref="mailto:alejandro.vaz.myt@gmail.com?body=Hello%20Alejandro%2C%0A%0A"
+        secondaryText="Or email me instead"
       />
     </main>
   );
