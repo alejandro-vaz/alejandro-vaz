@@ -104,7 +104,7 @@ export default function Home() {
       <section className="testimonial-section" aria-labelledby="testimonial-title">
         <header className="testimonial-heading">
           <h2 className="testimonial-title" id="testimonial-title">
-            What people I’ve worked with say.
+            Testimonials
           </h2>
         </header>
 
@@ -124,10 +124,19 @@ export default function Home() {
             </p>
           </blockquote>
           <figcaption className="testimonial-attribution">
-            <a className="testimonial-name" href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
-              Gaurav Pawar
-            </a>
-            <span className="testimonial-role">Open Source Maintainer · SmallVec</span>
+            <Image
+              className="testimonial-avatar"
+              src="/gaurav-pawar.jpg"
+              alt="Gaurav Pawar"
+              width={56}
+              height={56}
+            />
+            <div className="testimonial-attribution-copy">
+              <a className="testimonial-name" href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
+                Gaurav Pawar
+              </a>
+              <span className="testimonial-role">Open Source Maintainer · SmallVec</span>
+            </div>
           </figcaption>
         </figure>
       </section>

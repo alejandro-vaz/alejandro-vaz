@@ -925,12 +925,27 @@ strong:hover {
 
 .testimonial-attribution {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: baseline;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: center;
   gap: 1rem;
   margin-top: clamp(1.8rem, 4vw, 2.5rem);
   padding-top: 1.5rem;
   border-top: 1px solid var(--color-border);
+}
+
+.testimonial-avatar {
+  display: block;
+  width: 56px;
+  height: 56px;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 48%, var(--color-border));
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-attribution-copy {
+  display: grid;
+  justify-items: start;
+  gap: 0.3rem;
 }
 
 .testimonial-name {
@@ -948,11 +963,9 @@ strong:hover {
 }
 
 .testimonial-role {
-  justify-self: end;
   color: var(--color-muted);
   font-size: 0.82rem;
   line-height: 1.5;
-  text-align: right;
 }
 
 .contact-section {
