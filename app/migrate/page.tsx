@@ -1,4 +1,5 @@
 import Image from "next/image";
+import CallToAction from "../call-to-action";
 import RustBenefits from "../rust-benefits";
 
 export default function Migrate() {
@@ -95,26 +96,13 @@ export default function Migrate() {
         </ol>
       </section>
 
-      <section className="migration-cta" aria-labelledby="migration-cta-title">
-        <div className="migration-cta-card">
-          <div className="migration-cta-copy">
-            <span className="migration-process-eyebrow">LET’S TALK</span>
-            <h2 id="migration-cta-title">Let’s talk about your migration.</h2>
-            <p>
-              Bring your codebase, constraints, and questions. We’ll talk through
-              the problem and possible next steps together.
-            </p>
-          </div>
-          <a
-            className="migration-cta-link"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/migration"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Book an initial call <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
+      <CallToAction
+        titleId="migration-cta-title"
+        title="Let’s talk about your migration."
+        description="Bring your codebase, constraints, and questions. We’ll talk through the problem and possible next steps together."
+        href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/migration"
+        linkText="Book an initial call"
+      />
     </main>
   );
 }

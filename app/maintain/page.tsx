@@ -1,3 +1,5 @@
+import CallToAction from "../call-to-action";
+
 export default function Maintain() {
   return (
     <main className="migration-page">
@@ -9,28 +11,13 @@ export default function Maintain() {
           <span className="migration-title-line">Rust codebase maintenance</span>
         </h1>
       </section>
-      <section className="migration-cta" aria-labelledby="maintenance-cta-title">
-        <div className="migration-cta-card">
-          <div className="migration-cta-copy">
-            <span className="migration-process-eyebrow">LET’S TALK</span>
-            <h2 id="maintenance-cta-title">
-              Let’s talk about your maintenance needs.
-            </h2>
-            <p>
-              Call me to discuss how I can keep your Rust codebase reliable and
-              well maintained.
-            </p>
-          </div>
-          <a
-            className="migration-cta-link"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/maintenance"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Book a call <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
+      <CallToAction
+        titleId="maintenance-cta-title"
+        title="Let’s talk about your maintenance needs."
+        description="Call me to discuss how I can keep your Rust codebase reliable and well maintained."
+        href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/maintenance"
+        linkText="Book a call"
+      />
     </main>
   );
 }

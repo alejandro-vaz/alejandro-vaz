@@ -1,4 +1,5 @@
 import Image from "next/image";
+import CallToAction from "./call-to-action";
 import RustBenefits from "./rust-benefits";
 
 export default function Home() {
@@ -131,25 +132,13 @@ export default function Home() {
         </figure>
       </section>
 
-      <section className="contact-section" aria-labelledby="contact-title">
-        <h2 className="contact-heading" id="contact-title">
-          Talk to me
-        </h2>
-
-        <p className="contact-copy">
-          Email me at{" "}
-          <a href="mailto:alejandro.vaz.myt@gmail.com?body=Hello%20Alejandro%2C%0A%0A">
-            alejandro.vaz.myt@gmail.com
-          </a>{" "}
-          or <a
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
-            target="_blank"
-            rel="noreferrer"
-          >
-            meet me on Cal.com
-          </a>.
-        </p>
-      </section>
+      <CallToAction
+        titleId="coffee-cta-title"
+        title="Let’s talk over coffee."
+        description="Have a project in mind or just want to chat? Let’s meet for a coffee and talk it through."
+        href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
+        linkText="Book a coffee chat"
+      />
     </main>
   );
 }
