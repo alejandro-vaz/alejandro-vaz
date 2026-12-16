@@ -964,6 +964,85 @@ strong:hover {
   line-height: 1.5;
 }
 
+.homepage-services {
+  border-top: 1px solid var(--color-border);
+  padding-block: var(--section-space);
+}
+
+.homepage-services-heading {
+  max-width: 760px;
+  margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+}
+
+.homepage-services-title {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 1.1;
+}
+
+.homepage-service-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.homepage-service-choice {
+  position: relative;
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, var(--color-border));
+  border-radius: 22px;
+  background: color-mix(in srgb, var(--color-surface) 72%, transparent);
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+.homepage-service-choice[href]:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-accent) 60%, var(--color-border));
+  background: color-mix(in srgb, var(--color-surface) 90%, var(--color-accent));
+}
+
+.homepage-service-choice[href]:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.homepage-service-choice-disabled {
+  opacity: 0.48;
+}
+
+.homepage-service-choice-title {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.homepage-service-choice p {
+  max-width: 30ch;
+  margin: 0.75rem 0 2rem;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.homepage-service-choice-arrow {
+  position: absolute;
+  right: clamp(1.25rem, 3vw, 2rem);
+  bottom: clamp(1.25rem, 3vw, 2rem);
+  color: var(--color-accent);
+  font-size: 1.15rem;
+}
+
 .contact-section {
   padding-block: var(--section-space-compact);
 }
@@ -1273,6 +1352,10 @@ strong:hover {
 }
 
 @media (max-width: 760px) {
+  .homepage-service-choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .migration-cta-card {
     align-items: flex-start;
     flex-direction: column;

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import CallToAction from "./call-to-action";
 import RustBenefits from "./rust-benefits";
 
 export default function Home() {
@@ -141,13 +140,36 @@ export default function Home() {
         </figure>
       </section>
 
-      <CallToAction
-        titleId="coffee-cta-title"
-        title="Let’s talk over coffee."
-        description="Have a project in mind or just want to chat? Let’s meet for a coffee and talk it through."
-        href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
-        linkText="Book a coffee chat"
-      />
+      <section className="homepage-services" aria-labelledby="homepage-services-title">
+        <header className="homepage-services-heading">
+          <span className="migration-process-eyebrow">WHAT I DO</span>
+          <h2 className="homepage-services-title" id="homepage-services-title">
+            Choose how I can help.
+          </h2>
+        </header>
+
+        <div className="homepage-service-choices">
+          <article
+            className="homepage-service-choice homepage-service-choice-disabled"
+            aria-disabled="true"
+          >
+            <h3 className="homepage-service-choice-title">Learn</h3>
+            <p>Build practical Rust skills with hands-on training for your team.</p>
+          </article>
+
+          <a className="homepage-service-choice" href="/maintain">
+            <h3 className="homepage-service-choice-title">Maintain</h3>
+            <p>Keep your Rust codebase reliable, current, and ready to evolve.</p>
+            <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a className="homepage-service-choice" href="/migrate">
+            <h3 className="homepage-service-choice-title">Migrate</h3>
+            <p>Move your codebase to safe, idiomatic Rust with an expert guide.</p>
+            <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
     </main>
   );
 }
