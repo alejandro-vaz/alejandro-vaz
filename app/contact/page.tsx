@@ -7,7 +7,6 @@ export default function Contact() {
           <h1 className="contact-page-title" id="contact-page-title">
             <strong>Talk</strong>{" "}to me.
           </h1>
-          <p>Choose the way that works for you.</p>
         </div>
 
         <nav className="contact-methods" aria-label="Ways to contact Alejandro">
@@ -41,8 +40,8 @@ export default function Contact() {
               </svg>
             </span>
             <span className="contact-method-copy">
-              <span className="contact-method-label">Schedule a coffee chat</span>
-              <span className="contact-method-value">Cal.com</span>
+              <span className="contact-method-label">Coffee chat</span>
+              <span className="contact-method-value">☕☕☕</span>
             </span>
             <span className="contact-method-arrow" aria-hidden="true">↗</span>
           </a>
