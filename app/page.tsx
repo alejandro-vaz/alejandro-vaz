@@ -109,20 +109,6 @@ export default function Home() {
         </header>
 
         <figure className="testimonial-card">
-          <span className="testimonial-mark" aria-hidden="true">“</span>
-          <blockquote className="testimonial-quote">
-            <p>
-              Alejandro has been a great dev, working with him has taught me many things.
-              While we maintained smallvec, he was always proactive, and especially with his
-              vision that has greatly <strong>increased smallvec usage</strong> and also as a co-maintainer, I
-              believe the v2 releases success is mainly due to that.
-            </p>
-            <p>
-              He is a great partner who <strong>can think long term</strong> and his engineering skills are
-              top tier. An understatement, that <strong>he can take really direct a product to
-              success purely due to his skills and leadership.</strong>
-            </p>
-          </blockquote>
           <figcaption className="testimonial-attribution">
             <Image
               className="testimonial-avatar"
@@ -137,7 +123,21 @@ export default function Home() {
               </a>
               <span className="testimonial-role">Open Source Maintainer · SmallVec</span>
             </div>
+            <span className="testimonial-mark" aria-hidden="true">“</span>
           </figcaption>
+          <blockquote className="testimonial-quote">
+            <p>
+              Alejandro has been a great dev, working with him has taught me many things.
+              While we maintained smallvec, he was always proactive, and especially with his
+              vision that has greatly <strong>increased smallvec usage</strong> and also as a co-maintainer, I
+              believe the v2 releases success is mainly due to that.
+            </p>
+            <p>
+              He is a great partner who <strong>can think long term</strong> and his engineering skills are
+              top tier. An understatement, that <strong>he can take really direct a product to
+              success purely due to his skills and leadership.</strong>
+            </p>
+          </blockquote>
         </figure>
       </section>
 
