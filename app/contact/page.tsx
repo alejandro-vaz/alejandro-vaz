@@ -41,7 +41,7 @@ export default function Contact() {
               </svg>
             </span>
             <span className="contact-method-copy">
-              <span className="contact-method-label">Schedule a meeting</span>
+              <span className="contact-method-label">Schedule a coffee chat</span>
               <span className="contact-method-value">Cal.com</span>
             </span>
             <span className="contact-method-arrow" aria-hidden="true">↗</span>
