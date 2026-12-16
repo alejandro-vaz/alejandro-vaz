@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import RustBenefits from "./rust-benefits";
 
 export default function Home() {
@@ -158,17 +159,17 @@ export default function Home() {
             <p>Build practical Rust skills with hands-on training for your team.</p>
           </article>
 
-          <a className="homepage-service-choice" href="/maintain">
+          <Link className="homepage-service-choice" href="/maintain">
             <h3 className="homepage-service-choice-title">Maintain</h3>
             <p>Keep your Rust codebase reliable, current, and ready to evolve.</p>
             <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
-          </a>
+          </Link>
 
-          <a className="homepage-service-choice" href="/migrate">
+          <Link className="homepage-service-choice" href="/migrate">
             <h3 className="homepage-service-choice-title">Migrate</h3>
             <p>Move your codebase to safe, idiomatic Rust with an expert guide.</p>
             <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
-          </a>
+          </Link>
         </div>
       </section>
     </main>
