@@ -310,6 +310,21 @@ button {
   padding-block: 0;
 }
 
+.maintenance-title {
+  animation: maintenance-levitate 4s ease-in-out infinite;
+}
+
+@keyframes maintenance-levitate {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
 .migration-process {
   padding-block: var(--section-space);
 }
@@ -1171,6 +1186,10 @@ strong:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .maintenance-title {
+    animation: none;
+  }
+
   .ambient-bubbles *,
   .ambient-bubbles {
     animation: none !important;
