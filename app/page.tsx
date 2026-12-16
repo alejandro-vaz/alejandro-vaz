@@ -142,7 +142,7 @@ export default function Home() {
             alejandro.vaz.myt@gmail.com
           </a>{" "}
           or <a
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
             target="_blank"
             rel="noreferrer"
           >

@@ -23,7 +23,7 @@ export default function Maintain() {
           </div>
           <a
             className="migration-cta-link"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/maintenance"
             target="_blank"
             rel="noreferrer"
           >

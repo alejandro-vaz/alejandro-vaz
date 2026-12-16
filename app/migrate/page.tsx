@@ -107,7 +107,7 @@ export default function Migrate() {
           </div>
           <a
             className="migration-cta-link"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/migration"
             target="_blank"
             rel="noreferrer"
           >

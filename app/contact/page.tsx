@@ -5,7 +5,7 @@ export default function Contact() {
         <div className="contact-intro">
           <span className="contact-eyebrow">CONTACT</span>
           <h1 className="contact-page-title" id="contact-page-title">
-            Talk to me.
+            <>Talk</>{" "}to me.
           </h1>
           <p>Choose the way that works for you.</p>
         </div>
@@ -30,7 +30,7 @@ export default function Contact() {
 
           <a
             className="contact-method"
-            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2"
+            href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
             target="_blank"
             rel="noreferrer"
           >
