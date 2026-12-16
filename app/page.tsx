@@ -102,6 +102,7 @@ export default function Home() {
 
       <section className="testimonial-section" aria-labelledby="testimonial-title">
         <header className="testimonial-heading">
+          <span className="section-eyebrow">CLIENT FEEDBACK</span>
           <h2 className="testimonial-title" id="testimonial-title">
             Testimonials
           </h2>
@@ -142,7 +143,7 @@ export default function Home() {
 
       <section className="homepage-services" aria-labelledby="homepage-services-title">
         <header className="homepage-services-heading">
-          <span className="migration-process-eyebrow">WHAT I DO</span>
+          <span className="section-eyebrow">WHAT I DO</span>
           <h2 className="homepage-services-title" id="homepage-services-title">
             Choose how I can help.
           </h2>

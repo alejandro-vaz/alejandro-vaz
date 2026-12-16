@@ -40,7 +40,7 @@ export default function RustBenefits() {
     <section className="rust-section" aria-labelledby="rust-title">
       <header className="rust-heading">
         <div>
-          <span className="rust-eyebrow">THE BUSINESS CASE</span>
+          <span className="section-eyebrow">THE BUSINESS CASE</span>
           <h2 className="rust-title" id="rust-title">
             Why Rust?
           </h2>

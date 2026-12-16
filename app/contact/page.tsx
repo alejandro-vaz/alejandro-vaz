@@ -3,7 +3,7 @@ export default function Contact() {
     <main className="page-shell">
       <section className="contact-page" aria-labelledby="contact-page-title">
         <div className="contact-intro">
-          <span className="contact-eyebrow">CONTACT</span>
+          <span className="section-eyebrow">CONTACT</span>
           <h1 className="contact-page-title" id="contact-page-title">
             <strong>Talk</strong>{" "}to me.
           </h1>

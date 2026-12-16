@@ -19,7 +19,7 @@ export default function CallToAction({
     <section className="migration-cta" aria-labelledby={titleId}>
       <div className="migration-cta-card">
         <div className="migration-cta-copy">
-          <span className="migration-process-eyebrow">{eyebrow}</span>
+          <span className="section-eyebrow">{eyebrow}</span>
           <h2 id={titleId}>{title}</h2>
           <p>{description}</p>
         </div>

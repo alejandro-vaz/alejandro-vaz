@@ -47,7 +47,7 @@ export default function Migrate() {
       <RustBenefits />
       <section className="migration-process" aria-labelledby="migration-process-title">
         <header className="migration-process-heading">
-          <span className="migration-process-eyebrow">THE PROCESS</span>
+          <span className="section-eyebrow">THE PROCESS</span>
           <h2 id="migration-process-title">
             From first conversation to confident handoff.
           </h2>

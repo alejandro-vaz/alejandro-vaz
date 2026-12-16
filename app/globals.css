@@ -431,9 +431,10 @@ button {
   margin: 0 auto clamp(2.5rem, 5vw, 4rem);
 }
 
-.migration-process-eyebrow {
+.section-eyebrow {
   display: block;
   margin-bottom: 0.8rem;
+  padding-inline-start: 0.5rem;
   color: var(--color-accent);
   font-size: 0.68rem;
   font-weight: 650;
@@ -782,15 +783,6 @@ strong:hover {
   margin: 0 auto clamp(2rem, 4vw, 3rem);
 }
 
-.rust-eyebrow {
-  display: block;
-  margin-bottom: 0.8rem;
-  color: var(--color-accent);
-  font-size: 0.68rem;
-  font-weight: 650;
-  letter-spacing: 0.16em;
-}
-
 .rust-title {
   margin: 0;
   color: var(--color-foreground);
@@ -875,17 +867,8 @@ strong:hover {
 }
 
 .testimonial-heading {
-  max-width: 760px;
+  max-width: 960px;
   margin: 0 auto clamp(2rem, 5vw, 3.5rem);
-}
-
-.testimonial-eyebrow {
-  display: block;
-  margin-bottom: 1rem;
-  color: var(--color-accent);
-  font-size: 0.72rem;
-  font-weight: 650;
-  letter-spacing: 0.15em;
 }
 
 .testimonial-title {
@@ -980,7 +963,7 @@ strong:hover {
 }
 
 .homepage-services-heading {
-  max-width: 760px;
+  max-width: 1000px;
   margin: 0 auto clamp(2rem, 5vw, 3.5rem);
 }
 
@@ -1111,15 +1094,6 @@ strong:hover {
   content: "";
   filter: blur(28px);
   pointer-events: none;
-}
-
-.contact-eyebrow {
-  display: block;
-  margin-bottom: 1.25rem;
-  color: var(--color-accent);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
 }
 
 .contact-page-title {
