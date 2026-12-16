@@ -216,6 +216,14 @@ button {
   font-weight: 600;
 }
 
+.site-link-disabled {
+  color: var(--color-muted);
+  cursor: not-allowed;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.45;
+}
+
 .site-links a:hover,
 .site-links a:focus-visible {
   color: var(--color-accent);

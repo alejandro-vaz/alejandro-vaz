@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const pages = [
-  { href: "/learn", label: "Learn" },
-  { href: "/maintain", label: "Maintain" },
-  { href: "/migrate", label: "Migrate" },
-  { href: "/contact", label: "Contact" },
+  { href: "/learn", label: "Learn", disabled: true },
+  { href: "/maintain", label: "Maintain", disabled: false },
+  { href: "/migrate", label: "Migrate", disabled: false },
+  { href: "/contact", label: "Contact", disabled: false },
 ] as const;
 
 export default function SiteNav() {
@@ -31,11 +31,19 @@ export default function SiteNav() {
         )}
 
         <div className="site-links">
-          {pages.map(({ href, label }) => {
+          {pages.map(({ href, label, disabled }) => {
             const isCurrentPage =
               pathname === href || pathname.startsWith(`${href}/`);
 
-            return isCurrentPage ? (
+            return disabled ? (
+              <span
+                key={href}
+                className="site-link-disabled"
+                aria-disabled="true"
+              >
+                {label}
+              </span>
+            ) : isCurrentPage ? (
               <span
                 key={href}
                 className="site-link-current"
