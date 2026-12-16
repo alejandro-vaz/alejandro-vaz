@@ -434,7 +434,7 @@ button {
 .section-eyebrow {
   display: block;
   margin-bottom: 0.8rem;
-  padding-inline-start: 0.5rem;
+  padding-inline-start: 1.5rem;
   color: var(--color-accent);
   font-size: 0.68rem;
   font-weight: 650;
@@ -647,6 +647,7 @@ button {
 .about-eyebrow,
 .about-label {
   display: block;
+  padding-inline-start: 1.5rem;
   color: var(--color-accent);
   font-size: 0.72rem;
   font-weight: 650;
