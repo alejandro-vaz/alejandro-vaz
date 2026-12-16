@@ -1,15 +1,28 @@
+import Image from "next/image";
 import RustBenefits from "../rust-benefits";
 
 export default function Migrate() {
   return (
     <main className="migration-page">
-      <section className="migration-hero" aria-labelledby="migration-title">
+      <section
+        className="migration-hero migration-hero-migrate"
+        aria-labelledby="migration-title"
+      >
         <h1 className="migration-title" id="migration-title">
           <span className="migration-title-line">Move your codebase</span>
           <span className="migration-title-line">
             to <strong>Rust.</strong>
           </span>
         </h1>
+        <Image
+          className="migration-ferris"
+          src="/ferris.svg"
+          alt=""
+          width={1200}
+          height={800}
+          unoptimized
+          preload
+        />
       </section>
       <RustBenefits />
       <section className="migration-process" aria-labelledby="migration-process-title">
