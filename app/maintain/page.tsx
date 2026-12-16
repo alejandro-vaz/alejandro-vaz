@@ -1,3 +1,4 @@
+import Image from "next/image";
 import CallToAction from "../call-to-action";
 
 export default function Maintain() {
@@ -10,6 +11,55 @@ export default function Maintain() {
           </span>
           <span className="migration-title-line">Rust codebase maintenance</span>
         </h1>
+      </section>
+      <section
+        className="testimonial-section"
+        aria-labelledby="maintenance-testimonial-title"
+      >
+        <header className="testimonial-heading">
+          <h2 className="testimonial-title" id="maintenance-testimonial-title">
+            Testimonials
+          </h2>
+        </header>
+
+        <figure className="testimonial-card">
+          <figcaption className="testimonial-attribution">
+            <Image
+              className="testimonial-avatar"
+              src="/gaurav-pawar.jpg"
+              alt="Gaurav Pawar"
+              width={56}
+              height={56}
+            />
+            <div className="testimonial-attribution-copy">
+              <a
+                className="testimonial-name"
+                href="https://www.linkedin.com/in/gauravpawar101/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Gaurav Pawar
+              </a>
+              <span className="testimonial-role">
+                Open Source Maintainer · SmallVec
+              </span>
+            </div>
+            <span className="testimonial-mark" aria-hidden="true">“</span>
+          </figcaption>
+          <blockquote className="testimonial-quote">
+            <p>
+              Alejandro has been a great dev, working with him has taught me many things.
+              While we maintained smallvec, he was always proactive, and especially with his
+              vision that has greatly <strong>increased smallvec usage</strong> and also as a co-maintainer, I
+              believe the v2 releases success is mainly due to that.
+            </p>
+            <p>
+              He is a great partner who <strong>can think long term</strong> and his engineering skills are
+              top tier. An understatement, that <strong>he can take really direct a product to
+              success purely due to his skills and leadership.</strong>
+            </p>
+          </blockquote>
+        </figure>
       </section>
       <CallToAction
         titleId="maintenance-cta-title"
