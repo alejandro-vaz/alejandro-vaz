@@ -336,6 +336,16 @@ button {
   justify-self: end;
 }
 
+@media (min-width: 761px) {
+  .migration-hero-migrate .migration-title {
+    transform: translateX(clamp(12px, 2vw, 28px));
+  }
+
+  .migration-hero-art {
+    transform: translateX(clamp(-22px, -1.5vw, -12px));
+  }
+}
+
 .migration-snacks {
   display: flex;
   align-items: center;
@@ -985,8 +995,10 @@ strong:hover {
 
 .homepage-service-choices {
   display: grid;
+  max-width: 1000px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1rem, 2vw, 1.5rem);
+  margin-inline: auto;
 }
 
 .homepage-service-choice {
