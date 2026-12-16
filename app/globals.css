@@ -191,7 +191,7 @@ button {
 
 .site-brand-current {
   color: var(--color-accent);
-  cursor: not-allowed;
+  cursor: default;
 }
 
 .site-links {
@@ -211,7 +211,7 @@ button {
 
 .site-link-current {
   color: var(--color-accent);
-  cursor: not-allowed;
+  cursor: default;
   font-size: 13px;
   font-weight: 600;
 }
@@ -1029,6 +1029,10 @@ strong:hover {
   font-weight: 600;
   letter-spacing: -0.07em;
   line-height: 1.02;
+}
+
+.contact-page-title strong {
+  padding-block: 0;
 }
 
 .contact-intro p {
