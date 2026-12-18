@@ -82,13 +82,13 @@ export default function Maintain() {
               I had the pleasure of working with Alejandro Vaz on smallvec v2, and it was a really good experience.
             </p>
             <p>
-              Some people write code like they are building a wall around themselves. Alejandro builds bridges. He works on the code, but he also works on the space between people: he explains his ideas clearly, he listens, and he makes sure everyone on the team is heard. In open source, where most talk happens in short comments between strangers, this is rare and very valuable.
+              Some people write code like they are building a wall around themselves. Alejandro builds bridges. He works on the code, but <strong>he also works on the space between people:</strong> he explains his ideas clearly, he listens, and he <strong>makes sure everyone on the team is heard.</strong> In open source, where most talk happens in short comments between strangers, this is rare and very valuable.
             </p>
             <p>
-              He also has a real hunger to grow. He asks good questions, takes feedback well, and comes back better each time. You can see that he cares about the work, and even more about the people doing it.
+              He also <strong>has a real hunger to grow.</strong> He asks good questions, <strong>takes feedback well,</strong> and comes back better each time. You can see that <strong>he cares about the work, and even more about the people doing it.</strong>
             </p>
             <p>
-              Any team that gets Alejandro gets a good engineer and a better place to work. I am happy to recommend him, and I am sure the bridges he builds will carry him far.
+              <strong>Any team that gets Alejandro gets a good engineer and a better place to work.</strong> I am happy to recommend him, and I am sure the bridges he builds will carry him far.
             </p>
           </blockquote>
         </figure>
