@@ -12,6 +12,56 @@ export default function Maintain() {
           <span className="migration-title-line">Rust codebase maintenance</span>
         </h1>
       </section>
+      <section className="migration-process" aria-labelledby="maintenance-process-title">
+        <header className="migration-process-heading">
+          <span className="section-eyebrow">THE PROCESS</span>
+          <h2 id="maintenance-process-title">
+            From first conversation to confident handoff.
+          </h2>
+        </header>
+
+        <ol className="migration-timeline" aria-label="Maintenance steps">
+          <li className="migration-timeline-step">
+            <span className="migration-timeline-number" aria-hidden="true">01</span>
+            <div>
+              <h3>Discovery Call</h3>
+              <p>
+                You <strong>explain all the problems in detail.</strong> We discuss how I can help
+                solve them, signing a Non-Disclosure Agreement if needed.
+              </p>
+            </div>
+          </li>
+          <li className="migration-timeline-step">
+            <span className="migration-timeline-number" aria-hidden="true">02</span>
+            <div>
+              <h3>Repository and Scope Review</h3>
+              <p>
+                I <strong>review the repository</strong> and migration scope to shape a plan
+                around your actual codebase.
+              </p>
+            </div>
+          </li>
+          <li className="migration-timeline-step">
+            <span className="migration-timeline-number" aria-hidden="true">03</span>
+            <div>
+              <h3>Idiomatic, Safe Rust</h3>
+              <p>
+                I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust; and unblock any other limitations you would have encountered on the way.
+              </p>
+            </div>
+          </li>
+          <li className="migration-timeline-step">
+            <span className="migration-timeline-number" aria-hidden="true">04</span>
+            <div>
+              <h3>Team Training</h3>
+              <p>
+                <strong>I train your team</strong> to understand, maintain, and extend the
+                codebase after I’m gone.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
       <section
         className="testimonial-section"
         aria-labelledby="maintenance-testimonial-title"
