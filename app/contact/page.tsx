@@ -5,7 +5,7 @@ export default function Contact() {
         <div className="contact-intro">
           <span className="section-eyebrow">CONTACT</span>
           <h1 className="contact-page-title" id="contact-page-title">
-            <strong>Talk</strong>{" "}to me.
+            Talk to me.
           </h1>
         </div>
 
