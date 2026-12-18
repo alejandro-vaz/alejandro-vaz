@@ -16,7 +16,7 @@ export default function Maintain() {
         <header className="migration-process-heading">
           <span className="section-eyebrow">THE PROCESS</span>
           <h2 id="maintenance-process-title">
-            From first conversation to confident handoff.
+            From first review to steady maintenance.
           </h2>
         </header>
 
@@ -26,37 +26,38 @@ export default function Maintain() {
             <div>
               <h3>Discovery Call</h3>
               <p>
-                You <strong>explain all the problems in detail.</strong> We discuss how I can help
-                solve them, signing a Non-Disclosure Agreement if needed.
+                <strong>You tell me</strong> about your codebase, its goals, and the challenges you’re facing.
+                We can sign a Non-Disclosure Agreement before discussing sensitive details.
               </p>
             </div>
           </li>
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">02</span>
             <div>
-              <h3>Repository and Scope Review</h3>
+              <h3>Repository and Community Review</h3>
               <p>
-                I <strong>review the repository</strong> and migration scope to shape a plan
-                around your actual codebase.
+                I review the code, open issues and pull requests, release history, and community
+                activity to <strong>understand the project and its maintenance needs.</strong>
               </p>
             </div>
           </li>
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">03</span>
             <div>
-              <h3>Idiomatic, Safe Rust</h3>
+              <h3>Clear the Backlog and Mobilize Contributors</h3>
               <p>
-                I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust; and unblock any other limitations you would have encountered on the way.
+                I <strong>work through the agreed initial backlog, improve the contributor experience,</strong>
+                and help contributors find clear ways to get involved.
               </p>
             </div>
           </li>
           <li className="migration-timeline-step">
             <span className="migration-timeline-number" aria-hidden="true">04</span>
             <div>
-              <h3>Team Training</h3>
+              <h3>Ongoing Project Maintenance</h3>
               <p>
-                <strong>I train your team</strong> to understand, maintain, and extend the
-                codebase after I’m gone.
+                I <strong>continuously review contributions, triage issues, prepare releases, and open
+                issues</strong> to track follow-up work and keep the project moving.
               </p>
             </div>
           </li>
