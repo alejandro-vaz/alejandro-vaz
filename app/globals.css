@@ -962,15 +962,6 @@ strong:hover {
   object-fit: cover;
 }
 
-.testimonial-avatar-initials {
-  display: grid;
-  place-items: center;
-  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-surface));
-  color: var(--color-accent);
-  font-size: 0.9rem;
-  font-weight: 650;
-}
-
 .testimonial-attribution-copy {
   display: grid;
   justify-items: start;

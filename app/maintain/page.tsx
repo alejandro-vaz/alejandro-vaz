@@ -64,12 +64,16 @@ export default function Maintain() {
 
         <figure className="testimonial-card">
           <figcaption className="testimonial-attribution">
-            <span className="testimonial-avatar testimonial-avatar-initials" aria-hidden="true">
-              KF
-            </span>
+            <Image
+              className="testimonial-avatar"
+              src="/khashayar-fereidani.png"
+              alt="Khashayar Fereidani"
+              width={56}
+              height={56}
+            />
             <div className="testimonial-attribution-copy">
               <span className="testimonial-name">Khashayar Fereidani</span>
-              <span className="testimonial-role">Self-employed Security Researcher</span>
+              <span className="testimonial-role">Security Researcher</span>
             </div>
             <span className="testimonial-mark" aria-hidden="true">“</span>
           </figcaption>
