@@ -918,6 +918,10 @@ strong:hover {
     color-mix(in srgb, var(--color-surface) 72%, transparent);
 }
 
+.testimonial-card + .testimonial-card {
+  margin-top: 1rem;
+}
+
 .testimonial-mark {
   display: block;
   color: var(--color-accent);
@@ -956,6 +960,15 @@ strong:hover {
   border: 1px solid color-mix(in srgb, var(--color-accent) 48%, var(--color-border));
   border-radius: 50%;
   object-fit: cover;
+}
+
+.testimonial-avatar-initials {
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-surface));
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 650;
 }
 
 .testimonial-attribution-copy {

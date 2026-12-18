@@ -140,6 +140,33 @@ export default function Home() {
             </p>
           </blockquote>
         </figure>
+
+        <figure className="testimonial-card">
+          <figcaption className="testimonial-attribution">
+            <span className="testimonial-avatar testimonial-avatar-initials" aria-hidden="true">
+              KF
+            </span>
+            <div className="testimonial-attribution-copy">
+              <span className="testimonial-name">Khashayar Fereidani</span>
+              <span className="testimonial-role">Self-employed Security Researcher</span>
+            </div>
+            <span className="testimonial-mark" aria-hidden="true">“</span>
+          </figcaption>
+          <blockquote className="testimonial-quote">
+            <p>
+              I had the pleasure of working with Alejandro Vaz on smallvec v2, and it was a really good experience.
+            </p>
+            <p>
+              Some people write code like they are building a wall around themselves. Alejandro builds bridges. He works on the code, but he also works on the space between people: he explains his ideas clearly, he listens, and he makes sure everyone on the team is heard. In open source, where most talk happens in short comments between strangers, this is rare and very valuable.
+            </p>
+            <p>
+              He also has a real hunger to grow. He asks good questions, takes feedback well, and comes back better each time. You can see that he cares about the work, and even more about the people doing it.
+            </p>
+            <p>
+              Any team that gets Alejandro gets a good engineer and a better place to work. I am happy to recommend him, and I am sure the bridges he builds will carry him far.
+            </p>
+          </blockquote>
+        </figure>
       </section>
 
       <section className="homepage-services" aria-labelledby="homepage-services-title">
