@@ -27,6 +27,19 @@ export default function Contact() {
             <span className="contact-method-arrow" aria-hidden="true">↗</span>
           </a>
 
+          <a className="contact-method" href="tel:+34679983643">
+            <span className="contact-method-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <path d="M7.2 3.5h2.1l1.2 4.2-1.8 1.8a15 15 0 0 0 5.8 5.8l1.8-1.8 4.2 1.2v2.1a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5.2 5.7a2 2 0 0 1 2-2.2Z" />
+              </svg>
+            </span>
+            <span className="contact-method-copy">
+              <span className="contact-method-label">Phone</span>
+              <span className="contact-method-value">+34 679 98 36 43</span>
+            </span>
+            <span className="contact-method-arrow" aria-hidden="true">↗</span>
+          </a>
+
           <a
             className="contact-method"
             href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
