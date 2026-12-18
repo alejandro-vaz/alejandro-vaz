@@ -103,7 +103,7 @@ export default function Home() {
 
       <section className="testimonial-section" aria-labelledby="testimonial-title">
         <header className="testimonial-heading">
-          <span className="section-eyebrow">CLIENT FEEDBACK</span>
+          <span className="section-eyebrow">FEEDBACK</span>
           <h2 className="testimonial-title" id="testimonial-title">
             Testimonials
           </h2>

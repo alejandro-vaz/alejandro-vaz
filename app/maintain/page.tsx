@@ -17,7 +17,7 @@ export default function Maintain() {
         aria-labelledby="maintenance-testimonial-title"
       >
         <header className="testimonial-heading">
-          <span className="section-eyebrow">CLIENT FEEDBACK</span>
+          <span className="section-eyebrow">FEEDBACK</span>
           <h2 className="testimonial-title" id="maintenance-testimonial-title">
             Testimonials
           </h2>
