@@ -779,6 +779,8 @@ button {
   color: var(--color-muted);
   font-size: clamp(0.98rem, 1.7vw, 1.08rem);
   line-height: 1.75;
+  text-align: justify;
+  text-align-last: left;
 }
 
 strong {
@@ -940,6 +942,8 @@ strong:hover {
 
 .testimonial-quote p {
   margin: 0;
+  text-align: justify;
+  text-align-last: left;
 }
 
 .testimonial-quote p + p {
