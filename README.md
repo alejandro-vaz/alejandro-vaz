@@ -1,4 +1,3 @@
 <div align="center">
-    <h2><b>Rust Engineer 🦀</b></h2>
-    <h3>Maintainer of SmallVec</h3>
+    <h2><b>Rust Engineer 🦀  / Open Source Maintainer @smallvec</b></h2>
 </div>
