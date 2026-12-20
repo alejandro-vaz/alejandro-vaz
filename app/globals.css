@@ -1,13 +1,13 @@
 :root {
   color-scheme: dark;
-  --color-background: #111713;
-  --color-surface: #18211b;
-  --color-foreground: #edf2ed;
-  --color-muted: #a4b0a6;
-  --color-border: rgb(202 220 205 / 13%);
-  --color-secondary: #294733;
-  --color-accent: #8bcf9b;
-  --color-accent-foreground: #142019;
+  --color-background: #15120f;
+  --color-surface: #1e1915;
+  --color-foreground: #f3eee9;
+  --color-muted: #b5aaa0;
+  --color-border: rgb(230 214 200 / 14%);
+  --color-secondary: #4b3022;
+  --color-accent: #f28a4b;
+  --color-accent-foreground: #24150d;
   --nav-height: 64px;
   --content-width: 1200px;
   --section-space: clamp(3rem, 5.5vw, 4.5rem);
@@ -79,18 +79,18 @@ button {
   inset: 0;
   display: block;
   overflow: hidden;
-  border: 1px solid rgb(220 247 232 / 9%);
+  border: 1px solid rgb(247 226 208 / 9%);
   border-radius: 50%;
   background:
-    radial-gradient(circle at 29% 24%, rgb(245 255 248 / 12%), transparent 22%),
-    radial-gradient(ellipse at 68% 32%, rgb(139 207 155 / 7%), transparent 43%),
+    radial-gradient(circle at 29% 24%, rgb(255 246 237 / 12%), transparent 22%),
+    radial-gradient(ellipse at 68% 32%, rgb(242 138 75 / 7%), transparent 43%),
     radial-gradient(ellipse at 35% 72%, rgb(119 177 202 / 6%), transparent 46%),
     radial-gradient(circle at 66% 71%, rgb(181 138 201 / 6%), transparent 42%),
-    radial-gradient(circle, transparent 62%, rgb(221 247 234 / 10%) 64%, rgb(139 207 155 / 3%) 68%, transparent 72%);
+    radial-gradient(circle, transparent 62%, rgb(255 232 212 / 10%) 64%, rgb(242 138 75 / 3%) 68%, transparent 72%);
   box-shadow:
-    inset 10px 12px 28px rgb(139 207 155 / 3%),
+    inset 10px 12px 28px rgb(242 138 75 / 3%),
     inset -12px -10px 30px rgb(106 159 181 / 4%),
-    0 0 60px rgb(139 207 155 / 2%);
+    0 0 60px rgb(242 138 75 / 2%);
   filter: blur(1.2px);
   opacity: 0.2;
   animation: bubble-rise 32s linear infinite;
@@ -294,8 +294,8 @@ button {
   z-index: 0;
   inset: -5rem calc(50% - 50vw) 15%;
   background:
-    radial-gradient(ellipse at 24% 30%, rgb(139 207 155 / 25%), transparent 38%),
-    radial-gradient(ellipse at 76% 34%, rgb(82 147 130 / 25%), transparent 34%);
+    radial-gradient(ellipse at 24% 30%, rgb(242 138 75 / 25%), transparent 38%),
+    radial-gradient(ellipse at 76% 34%, rgb(157 76 40 / 25%), transparent 34%);
   content: "";
   filter: blur(42px) saturate(115%);
   opacity: 0.85;
@@ -379,7 +379,7 @@ button {
 }
 
 .migration-snack-node {
-  background: #43853d;
+  background: #a8522b;
   transform: translateY(-3px) rotate(8deg);
 }
 
