@@ -123,7 +123,7 @@ export default function Home() {
               <a className="testimonial-name" href="https://www.linkedin.com/in/gauravpawar101/" target="_blank" rel="noreferrer">
                 Gaurav Pawar
               </a>
-              <span className="testimonial-role">Open Source Maintainer · SmallVec</span>
+              <span className="testimonial-role">Open Source Maintainer @ SmallVec</span>
             </div>
             <span className="testimonial-mark" aria-hidden="true">“</span>
           </figcaption>
@@ -209,6 +209,22 @@ export default function Home() {
             <p>Move your codebase to safe, idiomatic Rust with an expert guide.</p>
             <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
           </Link>
+
+          <article
+            className="homepage-service-choice homepage-service-choice-disabled"
+            aria-disabled="true"
+          >
+            <h3 className="homepage-service-choice-title">Consult</h3>
+            <p>Get focused guidance on Rust architecture, performance, and technical decisions.</p>
+          </article>
+
+          <article
+            className="homepage-service-choice homepage-service-choice-disabled"
+            aria-disabled="true"
+          >
+            <h3 className="homepage-service-choice-title">Hire</h3>
+            <p>Bring experienced Rust engineering to your team or project.</p>
+          </article>
         </div>
       </section>
     </main>
