@@ -190,11 +190,6 @@ button {
   text-decoration: none;
 }
 
-.site-brand-current {
-  color: var(--color-accent);
-  cursor: default;
-}
-
 .site-links {
   position: absolute;
   inset-inline: 0;
@@ -220,13 +215,6 @@ button {
   font-weight: 500;
   text-decoration: none;
   transition: color 160ms ease;
-}
-
-.site-link-current {
-  color: var(--color-accent);
-  cursor: default;
-  font-size: 13px;
-  font-weight: 600;
 }
 
 .site-link-disabled {
@@ -1291,10 +1279,6 @@ strong:hover {
   }
 
   .site-links a {
-    font-size: 11px;
-  }
-
-  .site-link-current {
     font-size: 11px;
   }
 

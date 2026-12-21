@@ -1,6 +1,6 @@
 import Image from "next/image";
-import CallToAction from "../call-to-action";
-import RustBenefits from "../rust-benefits";
+import CallToAction from "../components/call-to-action";
+import RustBenefits from "../components/rust-benefits";
 
 export default function Migrate() {
   return (

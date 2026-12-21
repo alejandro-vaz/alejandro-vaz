@@ -1,5 +1,5 @@
 import Image from "next/image";
-import CallToAction from "../call-to-action";
+import CallToAction from "../components/call-to-action";
 
 export default function Maintain() {
   return (
