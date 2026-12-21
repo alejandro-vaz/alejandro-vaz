@@ -202,6 +202,11 @@ button {
   align-items: center;
   justify-content: center;
   gap: clamp(14px, 2.4vw, 30px);
+  pointer-events: none;
+}
+
+.site-links > * {
+  pointer-events: auto;
 }
 
 .site-link-contact {
