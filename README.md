@@ -1,5 +1,5 @@
 <div align="center">
-    <h2><b>Rust Engineer 🦀  / Open Source Maintainer @ <a href="https://github.com/smallvec">SmallVec</a></b></h2>
+    <h2><b>Rust Engineer 🦀  / Executive Director @ <a href="https://github.com/smallvec">SmallVec</a></b></h2>
 </div>
 
 > Read more about the work I do on [my website](https://alejandrovaz.es).
