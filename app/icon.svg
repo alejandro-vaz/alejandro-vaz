@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#15120f" />
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#f28a4b" stroke-width="2" />
+  <text
+    x="32"
+    y="42"
+    fill="#f3eee9"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="25"
+    font-weight="700"
+    letter-spacing="-1.6"
+    text-anchor="middle"
+  >1911</text>
+</svg>
