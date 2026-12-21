@@ -1,6 +1,7 @@
 import Image from "next/image";
-import CallToAction from "../components/call-to-action";
-import RustBenefits from "../components/rust-benefits";
+import CallToAction from "../components/cta";
+import Timeline from "../components/timeline";
+import Rust from "../components/rust";
 
 export default function Migrate() {
   return (
@@ -44,57 +45,49 @@ export default function Migrate() {
           </ul>
         </div>
       </section>
-      <RustBenefits />
-      <section className="migration-process" aria-labelledby="migration-process-title">
-        <header className="migration-process-heading">
-          <span className="section-eyebrow">THE PROCESS</span>
-          <h2 id="migration-process-title">
-            From first conversation to confident handoff.
-          </h2>
-        </header>
-
-        <ol className="migration-timeline" aria-label="Migration steps">
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">01</span>
-            <div>
-              <h3>Discovery Call</h3>
-              <p>
+      <Rust />
+      <Timeline
+        titleId="migration-process-title"
+        title="From first conversation to confident handoff."
+        ariaLabel="Migration steps"
+        steps={[
+          {
+            title: "Discovery Call",
+            description: (
+              <>
                 You <strong>explain all the problems in detail.</strong> We discuss how I can help
                 solve them, signing a Non-Disclosure Agreement if needed.
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">02</span>
-            <div>
-              <h3>Repository and Scope Review</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Repository and Scope Review",
+            description: (
+              <>
                 I <strong>review the repository</strong> and migration scope to shape a plan
                 around your actual codebase.
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">03</span>
-            <div>
-              <h3>Idiomatic, Safe Rust</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Idiomatic, Safe Rust",
+            description: (
+              <>
                 I <strong>carry out the agreed migration</strong> into idiomatic, safe Rust; and unblock any other limitations you would have encountered on the way.
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">04</span>
-            <div>
-              <h3>Team Training</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Team Training",
+            description: (
+              <>
                 <strong>I train your team</strong> to understand, maintain, and extend the
                 codebase after I’m gone.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </section>
+              </>
+            ),
+          },
+        ]}
+      />
 
       <CallToAction
         titleId="migration-cta-title"

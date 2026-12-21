@@ -1,5 +1,6 @@
 import Image from "next/image";
-import CallToAction from "../components/call-to-action";
+import CallToAction from "../components/cta";
+import Timeline from "../components/timeline";
 
 export default function Maintain() {
   return (
@@ -12,57 +13,49 @@ export default function Maintain() {
           <span className="migration-title-line">Rust codebase maintenance</span>
         </h1>
       </section>
-      <section className="migration-process" aria-labelledby="maintenance-process-title">
-        <header className="migration-process-heading">
-          <span className="section-eyebrow">THE PROCESS</span>
-          <h2 id="maintenance-process-title">
-            From first review to steady maintenance.
-          </h2>
-        </header>
-
-        <ol className="migration-timeline" aria-label="Maintenance steps">
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">01</span>
-            <div>
-              <h3>Discovery Call</h3>
-              <p>
+      <Timeline
+        titleId="maintenance-process-title"
+        title="From first review to steady maintenance."
+        ariaLabel="Maintenance steps"
+        steps={[
+          {
+            title: "Discovery Call",
+            description: (
+              <>
                 <strong>You tell me</strong> about your codebase, its goals, and the challenges you’re facing.
                 We can sign a Non-Disclosure Agreement before discussing sensitive details.
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">02</span>
-            <div>
-              <h3>Repository and Community Review</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Repository and Community Review",
+            description: (
+              <>
                 I review the code, open issues and pull requests, release history, and community
                 activity to <strong>understand the project and its maintenance needs.</strong>
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">03</span>
-            <div>
-              <h3>Clear the Backlog and Mobilize Contributors</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Clear the Backlog and Mobilize Contributors",
+            description: (
+              <>
                 I <strong>work through the agreed initial backlog, improve the contributor experience,</strong>
                 and help contributors find clear ways to get involved.
-              </p>
-            </div>
-          </li>
-          <li className="migration-timeline-step">
-            <span className="migration-timeline-number" aria-hidden="true">04</span>
-            <div>
-              <h3>Ongoing Project Maintenance</h3>
-              <p>
+              </>
+            ),
+          },
+          {
+            title: "Ongoing Project Maintenance",
+            description: (
+              <>
                 I <strong>continuously review contributions, triage issues, prepare releases, and open
                 issues</strong> to track follow-up work and keep the project moving.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </section>
+              </>
+            ),
+          },
+        ]}
+      />
       <section
         className="testimonial-section"
         aria-labelledby="maintenance-testimonial-title"

@@ -1,6 +1,5 @@
 const benefits = [
   {
-    number: "1.",
     category: "INFRASTRUCTURE",
     title: "Less Machines Required.",
     description: (
@@ -12,7 +11,6 @@ const benefits = [
     ),
   },
   {
-    number: "2.",
     category: "RELIABILITY",
     title: "Fewer Safety Risks.",
     description: (
@@ -23,7 +21,6 @@ const benefits = [
     ),
   },
   {
-    number: "3.",
     category: "EXTENSIBILITY",
     title: "Add Features and Subsystems Reliably.",
     description: (
@@ -52,10 +49,10 @@ export default function RustBenefits() {
       </header>
 
       <div className="rust-benefit-grid">
-        {benefits.map((benefit) => (
+        {benefits.map((benefit, index) => (
           <article className="rust-benefit-card" key={benefit.number}>
             <div className="rust-benefit-meta">
-              <span className="rust-benefit-number">{benefit.number}</span>
+              <span className="rust-benefit-number">{index + 1}.</span>
               <span className="rust-benefit-category">{benefit.category}</span>
             </div>
             <h3>{benefit.title}</h3>
