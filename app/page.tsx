@@ -152,7 +152,14 @@ export default function Home() {
               height={56}
             />
             <div className="testimonial-attribution-copy">
-              <span className="testimonial-name">Khashayar Fereidani</span>
+              <a
+                className="testimonial-name"
+                href="https://www.linkedin.com/in/fereidani/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Khashayar Fereidani
+              </a>
               <span className="testimonial-role">Security Researcher</span>
             </div>
             <span className="testimonial-mark" aria-hidden="true">“</span>
