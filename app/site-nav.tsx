@@ -7,6 +7,8 @@ const pages = [
   { href: "/learn", label: "Learn", disabled: true },
   { href: "/maintain", label: "Maintain", disabled: false },
   { href: "/migrate", label: "Migrate", disabled: false },
+  { href: "/consult", label: "Consult", disabled: true },
+  { href: "/hire", label: "Hire", disabled: true },
   { href: "/contact", label: "Contact", disabled: false },
 ] as const;
 
