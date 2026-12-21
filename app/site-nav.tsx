@@ -34,6 +34,7 @@ export default function SiteNav() {
           {pages.map(({ href, label, disabled }) => {
             const isCurrentPage =
               pathname === href || pathname.startsWith(`${href}/`);
+            const isContact = href === "/contact";
 
             return disabled ? (
               <span
@@ -46,14 +47,18 @@ export default function SiteNav() {
             ) : isCurrentPage ? (
               <span
                 key={href}
-                className="site-link-current"
+                className={`site-link-current${isContact ? " site-link-contact" : ""}`}
                 aria-current="page"
                 aria-disabled="true"
               >
                 {label}
               </span>
             ) : (
-              <Link key={href} href={href}>
+              <Link
+                key={href}
+                href={href}
+                className={isContact ? "site-link-contact" : undefined}
+              >
                 {label}
               </Link>
             );

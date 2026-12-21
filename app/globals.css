@@ -171,6 +171,7 @@ button {
 }
 
 .site-nav {
+  position: relative;
   display: flex;
   width: min(100% - 48px, var(--content-width));
   height: 100%;
@@ -195,10 +196,17 @@ button {
 }
 
 .site-links {
+  position: absolute;
+  inset-inline: 0;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: clamp(14px, 2.4vw, 30px);
-  margin-left: clamp(24px, 4vw, 48px);
+}
+
+.site-link-contact {
+  position: absolute;
+  right: 0;
 }
 
 .site-links a {
