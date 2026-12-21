@@ -67,7 +67,7 @@ export default function Home() {
               <span className="about-label">RESEARCH</span>
               <h3>Programming Language Researcher</h3>
               <p>
-                I'm a <strong>compiler theory author on arXiv</strong>, researching and sharing technical knowledge.
+                I&apos;m a <strong>compiler theory author on arXiv</strong>, researching and sharing technical knowledge.
               </p>
             </div>
           </article>
@@ -117,7 +117,6 @@ export default function Home() {
         <div className="homepage-service-choices">
           <article
             className="homepage-service-choice homepage-service-choice-disabled"
-            aria-disabled="true"
           >
             <h3 className="homepage-service-choice-title">Learn</h3>
             <p>Build practical Rust skills with hands-on training for your team.</p>
@@ -137,7 +136,6 @@ export default function Home() {
 
           <article
             className="homepage-service-choice homepage-service-choice-disabled"
-            aria-disabled="true"
           >
             <h3 className="homepage-service-choice-title">Consult</h3>
             <p>Get focused guidance on Rust architecture, performance, and technical decisions.</p>
@@ -145,7 +143,6 @@ export default function Home() {
 
           <article
             className="homepage-service-choice homepage-service-choice-disabled"
-            aria-disabled="true"
           >
             <h3 className="homepage-service-choice-title">Hire</h3>
             <p>Bring experienced Rust engineering to your team or project.</p>

@@ -1,14 +1,16 @@
+import ContactHero from "./hero";
+
 export default function Contact() {
   return (
     <main className="page-shell contact-shell">
       <div className="contact-page">
         <section className="contact-group" aria-labelledby="contact-page-title">
-          <header className="contact-intro">
-            <span className="section-eyebrow">CONTACT</span>
-            <h1 className="contact-page-title" id="contact-page-title">
-              Talk to me.
-            </h1>
-          </header>
+          <ContactHero
+            eyebrow="CONTACT"
+            title="Talk to me."
+            titleId="contact-page-title"
+            heading="h1"
+          />
 
           <nav className="contact-methods" aria-label="Ways to contact Alejandro">
             <a
@@ -63,12 +65,12 @@ export default function Contact() {
         </section>
 
         <section className="contact-group contact-profiles" aria-labelledby="contact-profiles-title">
-          <header className="contact-intro">
-            <span className="section-eyebrow">ELSEWHERE</span>
-            <h2 className="contact-page-title" id="contact-profiles-title">
-              My profiles.
-            </h2>
-          </header>
+          <ContactHero
+            eyebrow="ELSEWHERE"
+            title="My profiles."
+            titleId="contact-profiles-title"
+            heading="h2"
+          />
 
           <nav className="contact-methods" aria-label="Alejandro's profiles">
             <a
