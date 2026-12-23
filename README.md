@@ -8,7 +8,7 @@
 
 I work with Rust, from web backends to low-level, unsafe code.
 
-This includes, but is not limited to: unsafe Rust, performance, API design, fuzzing, backend services, databases.
+This includes, but is not limited to: unsafe Rust, performance, API design, fuzzing, backend services, compilers, databases.
 
 ## Work with me
 
