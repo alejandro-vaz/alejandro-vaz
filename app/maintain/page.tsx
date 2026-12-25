@@ -1,6 +1,6 @@
 import Image from "next/image";
-import CallToAction from "../components/cta";
-import Timeline from "../components/timeline";
+import CallToAction from "../include/cta";
+import Timeline from "../include/timeline";
 import MaintainHero from "./hero";
 
 export default function Maintain() {

@@ -1,6 +1,6 @@
-import CallToAction from "../components/cta";
-import Timeline from "../components/timeline";
-import Rust from "../components/rust";
+import CallToAction from "../include/cta";
+import Timeline from "../include/timeline";
+import Rust from "../include/rust";
 import MigrateHero from "./hero";
 
 export default function Migrate() {
