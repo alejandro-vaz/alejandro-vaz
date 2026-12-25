@@ -57,7 +57,7 @@ export default function Migrate() {
         description="Bring your codebase, constraints, and questions. We’ll talk through the problem and possible next steps together."
         href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/migration"
         linkText="Book an initial call"
-        secondaryHref="mailto:alejandro.vaz.myt@gmail.com?body=Hello%20Alejandro%2C%0A%0A"
+        secondaryHref="mailto:me@alejandrovaz.es?body=Hello%20Alejandro%2C%0A%0A"
         secondaryText="Or email me instead"
       />
     </main>

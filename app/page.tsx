@@ -18,12 +18,11 @@ export default function Home() {
         <div className="hero-portrait">
           <Image
             className="hero-portrait-image"
-            src="https://avatars.githubusercontent.com/u/181576763?v=4"
+            src="/github-avatar.jpg"
             alt="Alejandro Vaz's GitHub profile picture"
             fill
             sizes="(max-width: 820px) 70vw, 410px"
             fetchPriority="high"
-            unoptimized
           />
         </div>
       </section>

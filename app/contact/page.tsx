@@ -15,7 +15,7 @@ export default function Contact() {
           <nav className="contact-methods" aria-label="Ways to contact Alejandro">
             <a
               className="contact-method"
-              href="mailto:alejandro.vaz.myt@gmail.com?body=Hello%20Alejandro%2C%0A%0A"
+              href="mailto:me@alejandrovaz.es?body=Hello%20Alejandro%2C%0A%0A"
             >
               <span className="contact-method-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -25,7 +25,7 @@ export default function Contact() {
               </span>
               <span className="contact-method-copy">
                 <span className="contact-method-label">Email</span>
-                <span className="contact-method-value">alejandro.vaz.myt@gmail.com</span>
+                <span className="contact-method-value">me@alejandrovaz.es</span>
               </span>
               <span className="contact-method-arrow" aria-hidden="true">↗</span>
             </a>

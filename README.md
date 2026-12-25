@@ -12,4 +12,4 @@ This includes, but is not limited to: unsafe Rust, performance, API design, fuzz
 
 ## Work with me
 
-For proposals, contact me at alejandro.vaz.myt@gmail.com or [schedule a virtual coffee](https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee?overlayCalendar=true).
+For proposals, contact me at me@alejandrovaz.es or [schedule a virtual coffee](https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee?overlayCalendar=true).
