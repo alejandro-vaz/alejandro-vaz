@@ -31,6 +31,7 @@ export async function POST(request: Request) {
       headers: {
         Authorization: `Token ${apiKey}`,
         "Content-Type": "application/json",
+        "X-Buttondown-Collision-Behavior": "add",
       },
       body: JSON.stringify({
         email_address: email,
@@ -40,8 +41,30 @@ export async function POST(request: Request) {
     });
 
     if (!response.ok) {
+      const upstreamError = (await response.json().catch(() => null)) as {
+        code?: unknown;
+        detail?: unknown;
+      } | null;
+      const code = typeof upstreamError?.code === "string" ? upstreamError.code : undefined;
+      const detail = typeof upstreamError?.detail === "string" ? upstreamError.detail : undefined;
+      let error = "Buttondown could not complete the subscription.";
+
+      if (response.status === 401) {
+        error = "Buttondown rejected the API key. Check BUTTONDOWN_API_KEY.";
+      } else if (response.status === 403) {
+        error = "This Buttondown API key does not have permission to add subscribers.";
+      } else if (code === "newsletter_not_accepting_subscribers") {
+        error = "This newsletter is currently unable to accept new subscribers.";
+      } else if (code === "subscriber_suppressed" || code === "email_blocked") {
+        error = "Buttondown cannot add this address. Please contact the newsletter owner.";
+      } else if (response.status === 429 || code === "rate_limited") {
+        error = "Too many signup attempts. Please try again later.";
+      } else if (detail) {
+        error = detail.slice(0, 240);
+      }
+
       return Response.json(
-        { error: "Subscription failed. Please check the address and try again." },
+        { error, code },
         { status: 502 },
       );
     }
