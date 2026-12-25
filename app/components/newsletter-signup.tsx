@@ -22,16 +22,9 @@ export default function NewsletterSignup() {
   }, []);
 
   useEffect(() => {
-    setHasWaited(false);
-    setHasReachedAbout(false);
-
-    if (pathname !== "/") {
-      return;
-    }
-
     const timeout = window.setTimeout(() => setHasWaited(true), 5000);
     return () => window.clearTimeout(timeout);
-  }, [pathname]);
+  }, []);
 
   useEffect(() => {
     setHasReachedAbout(false);
