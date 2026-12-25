@@ -119,7 +119,7 @@ export default function NewsletterSignup() {
       aria-hidden={!isVisible}
       inert={!isVisible}
     >
-      <span className="newsletter-title">Newsletter</span>
+      <span className="newsletter-title">Rust insights &amp; news from me</span>
       <form
         className="newsletter-form"
         onSubmit={handleSubmit}
