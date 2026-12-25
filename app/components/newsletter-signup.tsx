@@ -65,8 +65,8 @@ export default function NewsletterSignup() {
 
     if (shouldShow) {
       setIsRendered(true);
-      const frame = window.requestAnimationFrame(() => setIsVisible(true));
-      return () => window.cancelAnimationFrame(frame);
+      const timeout = window.setTimeout(() => setIsVisible(true), 20);
+      return () => window.clearTimeout(timeout);
     }
 
     setIsVisible(false);
