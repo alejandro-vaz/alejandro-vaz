@@ -11,6 +11,8 @@ export default function NewsletterSignup() {
   const [isReady, setIsReady] = useState(false);
   const [isRendered, setIsRendered] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
+  const [hasWaited, setHasWaited] = useState(false);
+  const [hasReachedAbout, setHasReachedAbout] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
 
@@ -20,7 +22,46 @@ export default function NewsletterSignup() {
   }, []);
 
   useEffect(() => {
-    const shouldShow = pathname === "/" && isReady && !hasSubmitted;
+    setHasWaited(false);
+    setHasReachedAbout(false);
+
+    if (pathname !== "/") {
+      return;
+    }
+
+    const timeout = window.setTimeout(() => setHasWaited(true), 5000);
+    return () => window.clearTimeout(timeout);
+  }, [pathname]);
+
+  useEffect(() => {
+    setHasReachedAbout(false);
+
+    if (pathname !== "/") {
+      return;
+    }
+
+    const aboutSection = document.querySelector(".about-section");
+    if (!aboutSection) {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setHasReachedAbout(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.1 },
+    );
+
+    observer.observe(aboutSection);
+    return () => observer.disconnect();
+  }, [pathname]);
+
+  useEffect(() => {
+    const shouldShow =
+      pathname === "/" && isReady && !hasSubmitted && hasWaited && hasReachedAbout;
 
     if (shouldShow) {
       setIsRendered(true);
@@ -31,7 +72,7 @@ export default function NewsletterSignup() {
     setIsVisible(false);
     const timeout = window.setTimeout(() => setIsRendered(false), 300);
     return () => window.clearTimeout(timeout);
-  }, [pathname, isReady, hasSubmitted]);
+  }, [pathname, isReady, hasSubmitted, hasWaited, hasReachedAbout]);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
