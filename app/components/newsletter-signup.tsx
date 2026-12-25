@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
+import { usePathname } from "next/navigation";
 
 const signupStorageKey = "newsletter-signup-submitted";
 
 export default function NewsletterSignup() {
+  const pathname = usePathname();
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [isReady, setIsReady] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -53,7 +55,7 @@ export default function NewsletterSignup() {
     }
   }
 
-  if (!isReady || hasSubmitted) {
+  if (pathname !== "/" || !isReady || hasSubmitted) {
     return null;
   }
 
