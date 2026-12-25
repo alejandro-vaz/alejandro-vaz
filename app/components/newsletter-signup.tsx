@@ -61,7 +61,10 @@ export default function NewsletterSignup() {
 
   useEffect(() => {
     const shouldShow =
-      pathname === "/" && isReady && !hasSubmitted && hasWaited && hasReachedAbout;
+      isReady &&
+      !hasSubmitted &&
+      (pathname === "/contact" ||
+        (pathname === "/" && hasWaited && hasReachedAbout));
 
     if (shouldShow) {
       setIsRendered(true);
