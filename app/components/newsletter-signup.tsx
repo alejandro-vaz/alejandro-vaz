@@ -1,23 +1,55 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 
 const signupStorageKey = "newsletter-signup-submitted";
 
 export default function NewsletterSignup() {
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [isReady, setIsReady] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState("");
 
   useEffect(() => {
     setHasSubmitted(window.localStorage.getItem(signupStorageKey) === "true");
     setIsReady(true);
   }, []);
 
-  function handleSubmit() {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setError("");
+    setIsSubmitting(true);
+
+    const formData = new FormData(event.currentTarget);
+    const email = String(formData.get("email") ?? "");
+
     try {
-      window.localStorage.setItem(signupStorageKey, "true");
-    } catch {
-      // Keep the current page state usable when browser storage is unavailable.
+      const response = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+
+      if (!response.ok) {
+        const result = (await response.json().catch(() => null)) as { error?: string } | null;
+        throw new Error(result?.error ?? "Subscription failed. Please try again.");
+      }
+
+      try {
+        window.localStorage.setItem(signupStorageKey, "true");
+      } catch {
+        // Keep the current page state usable when browser storage is unavailable.
+      }
+
+      setHasSubmitted(true);
+    } catch (submitError) {
+      setError(
+        submitError instanceof Error
+          ? submitError.message
+          : "Subscription failed. Please try again.",
+      );
+    } finally {
+      setIsSubmitting(false);
     }
   }
 
@@ -30,8 +62,6 @@ export default function NewsletterSignup() {
       <span className="newsletter-title">Newsletter</span>
       <form
         className="newsletter-form"
-        method="post"
-        action="https://buttondown.com/api/emails/embed-subscribe/alejandrovaz"
         onSubmit={handleSubmit}
       >
         <label className="newsletter-visually-hidden" htmlFor="bd-email">
@@ -46,10 +76,11 @@ export default function NewsletterSignup() {
           placeholder="Email address"
           required
         />
-        <button className="newsletter-submit" type="submit">
-          Subscribe
+        <button className="newsletter-submit" type="submit" disabled={isSubmitting}>
+          {isSubmitting ? "Subscribing…" : "Subscribe"}
         </button>
       </form>
+      {error && <p className="newsletter-error" role="alert">{error}</p>}
     </aside>
   );
 }
