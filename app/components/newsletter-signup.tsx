@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState } from "react";
 
 const signupStorageKey = "newsletter-signup-submitted";
 
@@ -13,14 +13,12 @@ export default function NewsletterSignup() {
     setIsReady(true);
   }, []);
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  function handleSubmit() {
     try {
       window.localStorage.setItem(signupStorageKey, "true");
     } catch {
       // Keep the current page state usable when browser storage is unavailable.
     }
-
-    setHasSubmitted(true);
   }
 
   if (!isReady || hasSubmitted) {
