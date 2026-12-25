@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 const signupStorageKey = "newsletter-signup-submitted";
 
-export default function NewsletterSignup() {
+export default function Newsletter() {
   const pathname = usePathname();
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [isReady, setIsReady] = useState(false);

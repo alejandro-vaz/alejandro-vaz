@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import Link from "next/link";
-import NewsletterSignup from "./components/newsletter-signup";
+import Newsletter from "./components/newsletter";
 import "./globals.css";
 
 const pages = [
@@ -73,7 +73,7 @@ export default function RootLayout({
           </nav>
         </header>
         {children}
-        <NewsletterSignup />
+        <Newsletter />
       </body>
     </html>
   );
