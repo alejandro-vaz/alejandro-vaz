@@ -14,8 +14,6 @@ export default function NewsletterSignup() {
   }, []);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-
     try {
       window.localStorage.setItem(signupStorageKey, "true");
     } catch {
@@ -41,14 +39,19 @@ export default function NewsletterSignup() {
         </p>
       </div>
 
-      <form className="newsletter-form" onSubmit={handleSubmit}>
-        <label className="newsletter-label" htmlFor="newsletter-email">
+      <form
+        className="newsletter-form"
+        method="post"
+        action="https://buttondown.com/api/emails/embed-subscribe/alejandrovaz"
+        onSubmit={handleSubmit}
+      >
+        <label className="newsletter-label" htmlFor="bd-email">
           Email address
         </label>
         <div className="newsletter-input-row">
           <input
             className="newsletter-input"
-            id="newsletter-email"
+            id="bd-email"
             name="email"
             type="email"
             autoComplete="email"
