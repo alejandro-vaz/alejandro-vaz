@@ -11,6 +11,7 @@ export default function Newsletter() {
   const [isReady, setIsReady] = useState(false);
   const [isRendered, setIsRendered] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
+  const [isDismissed, setIsDismissed] = useState(false);
   const [hasWaited, setHasWaited] = useState(false);
   const [hasReachedAbout, setHasReachedAbout] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -56,6 +57,7 @@ export default function Newsletter() {
     const shouldShow =
       isReady &&
       !hasSubmitted &&
+      !isDismissed &&
       (pathname === "/contact" ||
         (pathname === "/" && hasWaited && hasReachedAbout));
 
@@ -68,7 +70,7 @@ export default function Newsletter() {
     setIsVisible(false);
     const timeout = window.setTimeout(() => setIsRendered(false), 300);
     return () => window.clearTimeout(timeout);
-  }, [pathname, isReady, hasSubmitted, hasWaited, hasReachedAbout]);
+  }, [pathname, isReady, hasSubmitted, isDismissed, hasWaited, hasReachedAbout]);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -119,6 +121,14 @@ export default function Newsletter() {
       aria-hidden={!isVisible}
       inert={!isVisible}
     >
+      <button
+        className="newsletter-dismiss"
+        type="button"
+        aria-label="Dismiss newsletter signup"
+        onClick={() => setIsDismissed(true)}
+      >
+        <span aria-hidden="true">×</span>
+      </button>
       <span className="newsletter-title">Rust insights &amp; news from me</span>
       <form
         className="newsletter-form"
