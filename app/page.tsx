@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import NewsletterSignup from "./components/newsletter-signup";
 
 export default function Home() {
   return (
@@ -150,6 +149,5 @@ export default function Home() {
         </div>
       </section>
     </main>
-    <NewsletterSignup />
   );
 }
