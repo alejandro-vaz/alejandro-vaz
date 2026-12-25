@@ -9,6 +9,8 @@ export default function NewsletterSignup() {
   const pathname = usePathname();
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [isReady, setIsReady] = useState(false);
+  const [isRendered, setIsRendered] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
 
@@ -16,6 +18,20 @@ export default function NewsletterSignup() {
     setHasSubmitted(window.localStorage.getItem(signupStorageKey) === "true");
     setIsReady(true);
   }, []);
+
+  useEffect(() => {
+    const shouldShow = pathname === "/" && isReady && !hasSubmitted;
+
+    if (shouldShow) {
+      setIsRendered(true);
+      const frame = window.requestAnimationFrame(() => setIsVisible(true));
+      return () => window.cancelAnimationFrame(frame);
+    }
+
+    setIsVisible(false);
+    const timeout = window.setTimeout(() => setIsRendered(false), 300);
+    return () => window.clearTimeout(timeout);
+  }, [pathname, isReady, hasSubmitted]);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -55,12 +71,17 @@ export default function NewsletterSignup() {
     }
   }
 
-  if (pathname !== "/" || !isReady || hasSubmitted) {
+  if (!isRendered) {
     return null;
   }
 
   return (
-    <aside className="newsletter-signup" aria-label="Newsletter signup">
+    <aside
+      className={`newsletter-signup${isVisible ? " newsletter-signup-visible" : ""}`}
+      aria-label="Newsletter signup"
+      aria-hidden={!isVisible}
+      inert={!isVisible}
+    >
       <span className="newsletter-title">Newsletter</span>
       <form
         className="newsletter-form"
