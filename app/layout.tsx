@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Space_Grotesk } from "next/font/google";
 import Ambient from "./components/ambient";
 import Navbar from "./components/navbar";
@@ -28,6 +29,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Newsletter />
+        <Analytics />
       </body>
     </html>
   );
