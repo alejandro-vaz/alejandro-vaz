@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const pages = [
     { href: null, label: "Learn" },
+    { href: null, label: "Maintain" },
     { href: null, label: "Migrate" },
     { href: null, label: "Consult" },
     { href: "/hire", label: "Hire" },
