@@ -34,11 +34,11 @@ export default function Hire() {
                     </div>
 
                     <div className="hire-actions">
-                        <a className="hire-button" href="/cv.pdf" download>
+                        <a className="action-button hire-button" href="/cv.pdf" download>
                             Download my CV
                         </a>
                         <a
-                            className="hire-button"
+                            className="action-button hire-button"
                             href="https://www.linkedin.com/in/alejandro--vaz"
                             target="_blank"
                             rel="noreferrer"

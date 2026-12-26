@@ -146,7 +146,7 @@ export default function Newsletter() {
                     placeholder="Email address"
                     required
                 />
-                <button className="newsletter-submit" type="submit" disabled={isSubmitting}>
+                <button className="action-button newsletter-submit" type="submit" disabled={isSubmitting}>
                     {isSubmitting ? "Subscribing…" : "Subscribe"}
                 </button>
             </form>

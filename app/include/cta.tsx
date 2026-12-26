@@ -24,8 +24,8 @@ export default function CallToAction({
                     <p>{description}</p>
                 </div>
                 <div className="migration-cta-actions">
-                    <a className="migration-cta-link" href={href} target="_blank" rel="noreferrer">
-                        {linkText} <span aria-hidden="true">↗</span>
+                    <a className="action-button migration-cta-link" href={href} target="_blank" rel="noreferrer">
+                        {linkText} <span className="migration-cta-arrow" aria-hidden="true">↗</span>
                     </a>
                     {secondaryHref && secondaryText ? (
                         <a className="migration-cta-secondary" href={secondaryHref}>
