@@ -56,44 +56,60 @@ const testimonials = {
     },
 } as const;
 
-export default function Testimonials({ names }: { names: (keyof typeof testimonials)[] }) {
+type TestimonialName = keyof typeof testimonials;
+
+export function TestimonialCard({
+    name,
+    className,
+}: {
+    name: TestimonialName;
+    className?: string;
+}) {
+    const testimonial = testimonials[name];
+
     return (
-        <section className="testimonial-section" aria-label="Testimonials">
+        <figure className={className ? `testimonial-card ${className}` : "testimonial-card"}>
+            <figcaption className="testimonial-attribution">
+                <Image
+                    className="testimonial-avatar"
+                    src={testimonial.image}
+                    alt={name}
+                    width={56}
+                    height={56}
+                />
+                <div className="testimonial-attribution-copy">
+                    <a
+                        className="testimonial-name"
+                        href={testimonial.linkedin}
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        {name}
+                    </a>
+                    <span className="testimonial-role">{testimonial.role}{testimonial.company && " @ " + testimonial.company}</span>
+                </div>
+                <span className="testimonial-mark" aria-hidden="true">“</span>
+            </figcaption>
+            <blockquote className="testimonial-quote">{testimonial.quote}</blockquote>
+        </figure>
+    );
+}
+
+export default function Testimonials({
+    names,
+    className,
+}: {
+    names: TestimonialName[];
+    className?: string;
+}) {
+    return (
+        <section className={`testimonial-section${className ? ` ${className}` : ""}`} aria-label="Testimonials">
             <header className="testimonial-heading">
                 <span className="section-eyebrow">FEEDBACK</span>
                 <h2 className="testimonial-title">Testimonials</h2>
             </header>
 
-            {names.map((name) => {
-                const testimonial = testimonials[name];
-
-                return (
-                    <figure className="testimonial-card" key={name}>
-                        <figcaption className="testimonial-attribution">
-                            <Image
-                                className="testimonial-avatar"
-                                src={testimonial.image}
-                                alt={name}
-                                width={56}
-                                height={56}
-                            />
-                            <div className="testimonial-attribution-copy">
-                                <a
-                                    className="testimonial-name"
-                                    href={testimonial.linkedin}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                >
-                                    {name}
-                                </a>
-                                <span className="testimonial-role">{testimonial.role}{testimonial.company && " @ " + testimonial.company}</span>
-                            </div>
-                            <span className="testimonial-mark" aria-hidden="true">“</span>
-                        </figcaption>
-                        <blockquote className="testimonial-quote">{testimonial.quote}</blockquote>
-                    </figure>
-                );
-            })}
+            {names.map((name) => <TestimonialCard key={name} name={name} />)}
         </section>
     );
 }

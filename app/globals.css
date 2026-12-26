@@ -1397,45 +1397,16 @@ strong:hover {
 
 .hire-showcase {
     display: grid;
+    align-content: center;
     justify-items: center;
     gap: 1.5rem;
-    transform: translateY(1rem);
 }
 
-.hire-visual {
-    position: relative;
-    width: min(100%, 440px);
-    height: 340px;
-}
-
-.hire-ferris-image {
-    position: absolute;
-    top: -78px;
-    left: 50%;
-    width: 78%;
-    height: auto;
-    transform: translateX(-50%) rotate(-6deg);
-    filter: drop-shadow(0 14px 22px rgb(0 0 0 / 24%));
-}
-
-.hire-portrait {
-    position: absolute;
-    z-index: 1;
-    top: 92px;
-    left: 50%;
-    width: clamp(190px, 21vw, 250px);
-    aspect-ratio: 1;
-    overflow: hidden;
-    border: 8px solid color-mix(in srgb, var(--color-background) 85%, white);
-    border-radius: 50%;
-    background: var(--color-secondary);
-    box-shadow: 0 16px 42px rgb(0 0 0 / 38%), 0 0 0 1px color-mix(in srgb, var(--color-accent) 48%, transparent);
-    transform: translateX(-50%) rotate(3deg);
-}
-
-.hire-portrait-image {
-    object-fit: cover;
-    object-position: center 18%;
+.hire-featured-testimonial {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(1.25rem, 3vw, 2rem);
 }
 
 .hire-actions {
@@ -1451,6 +1422,12 @@ strong:hover {
     justify-content: center;
     padding: 0.9rem 1.2rem;
     font-size: 0.92rem;
+}
+
+.hire-gaurav-testimonial {
+    display: grid;
+    min-height: calc(100svh - var(--nav-height));
+    align-content: center;
 }
 
 
@@ -1517,20 +1494,6 @@ strong:hover {
 
     .hire-title {
         font-size: clamp(3rem, 10vw, 5rem);
-    }
-
-    .hire-showcase {
-        transform: translateY(0.5rem);
-    }
-
-    .hire-visual {
-        width: min(100%, 390px);
-        height: 300px;
-    }
-
-    .hire-portrait {
-        top: 80px;
-        width: clamp(185px, 50vw, 230px);
     }
 
     .hire-actions {
@@ -1641,14 +1604,6 @@ strong:hover {
 
     .hire-title {
         font-size: clamp(2.7rem, 12vw, 4.2rem);
-    }
-
-    .hire-visual {
-        height: 270px;
-    }
-
-    .hire-portrait {
-        top: 68px;
     }
 
     .hire-button {

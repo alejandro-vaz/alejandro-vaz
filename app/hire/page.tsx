@@ -1,6 +1,5 @@
-import Image from "next/image";
 import CallToAction from "../include/cta";
-import Testimonials from "../include/testimonials";
+import Testimonials, { TestimonialCard } from "../include/testimonials";
 
 export default function Hire() {
     return (
@@ -17,24 +16,7 @@ export default function Hire() {
                 </div>
 
                 <div className="hire-showcase">
-                    <div className="hire-visual">
-                        <Image
-                            className="hire-ferris-image"
-                            src="/ferris.svg"
-                            alt="Ferris, the Rust mascot"
-                            width={1200}
-                            height={800}
-                        />
-                        <div className="hire-portrait">
-                            <Image
-                                className="hire-portrait-image"
-                                src="/github-avatar.jpg"
-                                alt="Alejandro Vaz"
-                                fill
-                                sizes="(max-width: 820px) 55vw, 250px"
-                            />
-                        </div>
-                    </div>
+                    <TestimonialCard name="Khashayar Fereidani" className="hire-featured-testimonial" />
 
                     <div className="hire-actions">
                         <a className="action-button hire-button" href="/cv.pdf">
@@ -51,7 +33,7 @@ export default function Hire() {
                     </div>
                 </div>
             </section>
-            <Testimonials names={["Khashayar Fereidani", "Gaurav Pawar"]} />
+            <Testimonials names={["Gaurav Pawar"]} className="hire-gaurav-testimonial" />
             <CallToAction
                 titleId="hire-cta-title"
                 title="Ready to interview me?"
