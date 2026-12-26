@@ -32,15 +32,16 @@ const testimonials = {
                 <p>
                     … Some people write code like they are building a wall around themselves. Alejandro
                     builds bridges. <strong>He works on the code, but he also works on the space
-                    between people:</strong> he explains his ideas clearly, he listens, and he 
-                    <strong>makes sure everyone on the team is heard.</strong> In open source, where
-                    most talk happens in short comments between strangers, this is rare and very
+                    between people:</strong> he explains his ideas clearly, he listens,
+                    and he <strong>makes sure everyone on the team is heard.</strong> In open source, 
+                    where most talk happens in short comments between strangers, this is rare and very
                     valuable.
                 </p>
                 <p>
-                    He also <strong>has a real hunger to grow.</strong> He asks good questions, 
-                    <strong>takes feedback well,</strong> and comes back better each time. You can see
-                    that <strong>he cares about the work, and even more about the people doing it.</strong>
+                    He also <strong>has a real hunger to grow.</strong> He asks good 
+                    questions, <strong>takes feedback well,</strong> and comes back better each time. 
+                    You can see that <strong>he cares about the work, and even more about the people
+                    doing it.</strong>
                 </p>
                 <p>
                     <strong>Any team that gets Alejandro gets a good engineer and a better place to
