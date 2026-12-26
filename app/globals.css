@@ -1409,8 +1409,11 @@ strong:hover {
     margin: 0 calc(0px - var(--hire-card-bleed)) 0 0;
     padding: clamp(1.25rem, 3vw, 2rem);
     border-right: 0;
+    border-bottom-left-radius: 0;
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 3.5rem), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 3.5rem), transparent 100%);
 }
 
 .hire-actions {
