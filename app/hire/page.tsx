@@ -50,7 +50,7 @@ export default function Hire() {
                     </div>
                 </div>
             </section>
-            <Testimonials names={["Gaurav Pawar", "Khashayar Fereidani"]} />
+            <Testimonials names={["Khashayar Fereidani", "Gaurav Pawar"]} />
         </main>
     );
 }
