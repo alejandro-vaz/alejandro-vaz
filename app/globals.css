@@ -1418,8 +1418,10 @@ strong:hover {
 
 .hire-actions {
     display: grid;
-    width: min(100%, 288px);
+    width: min(100%, 520px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
+    margin-top: clamp(2rem, 3.5vw, 2.75rem);
 }
 
 .hire-button {
@@ -1427,8 +1429,9 @@ strong:hover {
     min-height: 54px;
     align-items: center;
     justify-content: center;
-    padding: 0.9rem 1.2rem;
+    padding: 0.9rem 1rem;
     font-size: 0.92rem;
+    text-align: center;
 }
 
 .hire-gaurav-testimonial {
@@ -1508,7 +1511,11 @@ strong:hover {
     }
 
     .hire-actions {
-        width: min(100%, 320px);
+        width: min(100%, 640px);
+    }
+
+    .hire-button {
+        min-height: 56px;
     }
 
     .contact-page {
@@ -1615,6 +1622,12 @@ strong:hover {
 
     .hire-title {
         font-size: clamp(2.7rem, 12vw, 4.2rem);
+    }
+
+    .hire-actions {
+        width: min(100%, 340px);
+        grid-template-columns: minmax(0, 1fr);
+        margin: 1.75rem auto 0;
     }
 
     .hire-button {
