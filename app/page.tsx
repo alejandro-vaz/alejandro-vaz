@@ -7,11 +7,10 @@ export default function Home() {
             <section className="hero-section" aria-labelledby="hero-title">
                 <div className="hero-copy">
                     <h1 className="hero-title" id="hero-title">
-                        <span className="hero-title-line">Fast and</span>
                         <span className="hero-title-line">
-                            <strong>human</strong>
+                            <strong>Rust</strong>
                         </span>
-                        <span className="hero-title-line">Rust consulting</span>
+                        <span className="hero-title-line">Engineer 🦀</span>
                     </h1>
                 </div>
 
@@ -138,12 +137,11 @@ export default function Home() {
                         <p>Get focused guidance on Rust architecture, performance, and technical decisions.</p>
                     </article>
 
-                    <article
-                        className="homepage-service-choice homepage-service-choice-disabled"
-                    >
+                    <Link className="homepage-service-choice" href="/hire">
                         <h3 className="homepage-service-choice-title">Hire</h3>
                         <p>Bring experienced Rust engineering to your team or project.</p>
-                    </article>
+                        <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
+                    </Link>
                 </div>
             </section>
         </main>
