@@ -5,7 +5,7 @@ type ContactHeroProps = {
   heading: "h1" | "h2";
 };
 
-export default function ContactHero({ eyebrow, title, titleId, heading }: ContactHeroProps) {
+export default function Hero({ eyebrow, title, titleId, heading }: ContactHeroProps) {
   const Heading = heading;
 
   return (

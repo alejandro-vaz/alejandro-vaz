@@ -1,4 +1,4 @@
-export default function MaintainHero() {
+export default function Hero() {
   return (
     <section className="migration-hero" aria-labelledby="maintenance-title">
       <h1 className="migration-title maintenance-title" id="maintenance-title">

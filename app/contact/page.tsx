@@ -1,11 +1,11 @@
-import ContactHero from "./hero";
+import Hero from "./hero";
 
 export default function Contact() {
   return (
     <main className="page-shell contact-shell">
       <div className="contact-page">
         <section className="contact-group" aria-labelledby="contact-page-title">
-          <ContactHero
+          <Hero
             eyebrow="CONTACT"
             title="Talk to me."
             titleId="contact-page-title"
@@ -65,7 +65,7 @@ export default function Contact() {
         </section>
 
         <section className="contact-group contact-profiles" aria-labelledby="contact-profiles-title">
-          <ContactHero
+          <Hero
             eyebrow="ELSEWHERE"
             title="My profiles."
             titleId="contact-profiles-title"

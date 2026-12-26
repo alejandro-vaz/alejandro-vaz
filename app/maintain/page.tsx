@@ -1,12 +1,12 @@
 import CallToAction from "../include/cta";
 import Timeline from "../include/timeline";
 import Testimonials from "../include/testimonials";
-import MaintainHero from "./hero";
+import Hero from "./hero";
 
 export default function Maintain() {
   return (
     <main className="migration-page">
-      <MaintainHero />
+      <Hero />
       <Timeline
         titleId="maintenance-process-title"
         title="From first review to steady maintenance."

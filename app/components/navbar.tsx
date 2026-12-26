@@ -1,12 +1,12 @@
 import Link from "next/link";
 
 const pages = [
-  { href: "/learn", label: "Learn", disabled: true },
-  { href: "/maintain", label: "Maintain", disabled: false },
-  { href: "/migrate", label: "Migrate", disabled: true },
-  { href: "/consult", label: "Consult", disabled: true },
-  { href: "/hire", label: "Hire", disabled: true },
-  { href: "/contact", label: "Contact", disabled: false },
+  { href: null, label: "Learn" },
+  { href: "/maintain", label: "Maintain" },
+  { href: null, label: "Migrate" },
+  { href: null, label: "Consult" },
+  { href: null, label: "Hire" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export default function Navbar() {
@@ -18,14 +18,14 @@ export default function Navbar() {
         </Link>
 
         <div className="site-links">
-          {pages.map(({ href, label, disabled }) =>
-            disabled ? (
-              <span key={href} className="site-link-disabled" aria-disabled="true">
+          {pages.map(({ href, label }) =>
+            href === null ? (
+              <span key={label} className="site-link-disabled" aria-disabled="true">
                 {label}
               </span>
             ) : (
               <Link
-                key={href}
+                key={label}
                 href={href}
                 className={href === "/contact" ? "site-link-contact" : undefined}
               >
