@@ -1399,7 +1399,7 @@ strong:hover {
     display: grid;
     justify-items: center;
     gap: 1.5rem;
-    transform: translateY(-1.1rem);
+    transform: translateY(2.5rem);
 }
 
 .hire-visual {
@@ -1410,7 +1410,7 @@ strong:hover {
 
 .hire-ferris-image {
     position: absolute;
-    top: -62px;
+    top: -78px;
     left: 50%;
     width: 78%;
     height: auto;
@@ -1520,7 +1520,7 @@ strong:hover {
     }
 
     .hire-showcase {
-        transform: none;
+        transform: translateY(1.5rem);
     }
 
     .hire-visual {
