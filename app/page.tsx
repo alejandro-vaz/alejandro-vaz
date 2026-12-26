@@ -127,11 +127,10 @@ export default function Home() {
             <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
           </Link>
 
-          <Link className="homepage-service-choice" href="/migrate">
+          <article className="homepage-service-choice homepage-service-choice-disabled">
             <h3 className="homepage-service-choice-title">Migrate</h3>
             <p>Move your codebase to safe, idiomatic Rust with an expert guide.</p>
-            <span className="homepage-service-choice-arrow" aria-hidden="true">↗</span>
-          </Link>
+          </article>
 
           <article
             className="homepage-service-choice homepage-service-choice-disabled"
