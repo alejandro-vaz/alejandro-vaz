@@ -5,6 +5,7 @@ export default function Hire() {
         <main className="page-shell hire-shell">
             <section className="hire-hero" aria-labelledby="hire-title">
                 <div className="hire-copy">
+                    <span className="section-eyebrow">RUST ENGINEER</span>
                     <h1 className="hire-title" id="hire-title">
                         <span className="hire-title-line">Include me on</span>
                         <span className="hire-title-line">
