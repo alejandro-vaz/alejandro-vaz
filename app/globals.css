@@ -1399,7 +1399,7 @@ strong:hover {
     display: grid;
     justify-items: center;
     gap: 1.5rem;
-    transform: translateY(2.5rem);
+    transform: translateY(1rem);
 }
 
 .hire-visual {
@@ -1520,7 +1520,7 @@ strong:hover {
     }
 
     .hire-showcase {
-        transform: translateY(1.5rem);
+        transform: translateY(0.5rem);
     }
 
     .hire-visual {

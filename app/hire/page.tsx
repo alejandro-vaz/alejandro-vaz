@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Testimonials from "../include/testimonials";
 
 export default function Hire() {
     return (
@@ -49,6 +50,7 @@ export default function Hire() {
                     </div>
                 </div>
             </section>
+            <Testimonials names={["Gaurav Pawar", "Khashayar Fereidani"]} />
         </main>
     );
 }
