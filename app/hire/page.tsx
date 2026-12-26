@@ -35,8 +35,8 @@ export default function Hire() {
                     </div>
 
                     <div className="hire-actions">
-                        <a className="action-button hire-button" href="/cv.pdf" download>
-                            Download my CV
+                        <a className="action-button hire-button" href="/cv.pdf">
+                            Take a look at my CV
                         </a>
                         <a
                             className="action-button hire-button"

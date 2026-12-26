@@ -1383,7 +1383,7 @@ strong:hover {
     font-size: clamp(3.3rem, 7.2vw, 6.1rem);
     font-weight: 600;
     letter-spacing: -0.075em;
-    line-height: 1.08;
+    line-height: 1.12;
 }
 
 .hire-title-line {
