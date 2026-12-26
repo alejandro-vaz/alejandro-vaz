@@ -1392,7 +1392,7 @@ strong:hover {
 }
 
 .hire-title strong {
-    padding-block: 0;
+    padding: 0 0.22em;
 }
 
 .hire-showcase {
