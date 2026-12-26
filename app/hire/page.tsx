@@ -1,4 +1,5 @@
 import Image from "next/image";
+import CallToAction from "../include/cta";
 import Testimonials from "../include/testimonials";
 
 export default function Hire() {
@@ -51,6 +52,13 @@ export default function Hire() {
                 </div>
             </section>
             <Testimonials names={["Khashayar Fereidani", "Gaurav Pawar"]} />
+            <CallToAction
+                titleId="hire-cta-title"
+                title="Ready to interview me?"
+                description="Let’s talk about your team and how I can contribute."
+                href="https://cal.com/alejandro-luis-vaz-mayato-87giz2/coffee"
+                linkText="Interview me"
+            />
         </main>
     );
 }
