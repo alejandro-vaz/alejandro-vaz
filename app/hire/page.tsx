@@ -1,0 +1,53 @@
+import Image from "next/image";
+
+export default function Hire() {
+    return (
+        <main className="page-shell hire-shell">
+            <section className="hire-hero" aria-labelledby="hire-title">
+                <div className="hire-copy">
+                    <h1 className="hire-title" id="hire-title">
+                        <span className="hire-title-line">Include me on</span>
+                        <span className="hire-title-line">
+                            <strong>your team</strong>
+                        </span>
+                    </h1>
+                </div>
+
+                <div className="hire-showcase">
+                    <div className="hire-visual">
+                        <Image
+                            className="hire-ferris-image"
+                            src="/ferris.svg"
+                            alt="Ferris, the Rust mascot"
+                            width={1200}
+                            height={800}
+                        />
+                        <div className="hire-portrait">
+                            <Image
+                                className="hire-portrait-image"
+                                src="/github-avatar.jpg"
+                                alt="Alejandro Vaz"
+                                fill
+                                sizes="(max-width: 820px) 55vw, 250px"
+                            />
+                        </div>
+                    </div>
+
+                    <div className="hire-actions">
+                        <a className="hire-button" href="/cv.pdf" download>
+                            Download my CV
+                        </a>
+                        <a
+                            className="hire-button"
+                            href="https://www.linkedin.com/in/alejandro--vaz"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            See my LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    );
+}

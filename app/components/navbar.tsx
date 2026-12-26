@@ -5,7 +5,7 @@ const pages = [
     { href: "/maintain", label: "Maintain" },
     { href: null, label: "Migrate" },
     { href: null, label: "Consult" },
-    { href: null, label: "Hire" },
+    { href: "/hire", label: "Hire" },
     { href: "/contact", label: "Contact" },
 ] as const;
 
