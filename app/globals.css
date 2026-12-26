@@ -1403,9 +1403,10 @@ strong:hover {
 }
 
 .hire-featured-testimonial {
-    width: calc(50% + 50vw);
+    --hire-card-bleed: max(24px, calc(50vw - 600px));
+    width: calc(100% + var(--hire-card-bleed));
     max-width: none;
-    margin: 0 calc(50% - 50vw) 0 0;
+    margin: 0 calc(0px - var(--hire-card-bleed)) 0 0;
     padding: clamp(1.25rem, 3vw, 2rem);
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
@@ -1437,6 +1438,10 @@ strong:hover {
     .site-nav,
     .page-shell {
         width: calc(100% - 32px);
+    }
+
+    .hire-featured-testimonial {
+        --hire-card-bleed: 16px;
     }
 
     .newsletter-signup {

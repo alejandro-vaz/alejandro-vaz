@@ -32,8 +32,8 @@ const testimonials = {
                 <p>
                     … Some people write code like they are building a wall around themselves. Alejandro
                     builds bridges. <strong>He works on the code, but he also works on the space
-                    between people: </strong>he explains his ideas clearly, he listens, and he
-                    <strong> makes sure everyone on the team is heard.</strong> In open source, where
+                    between people:</strong> he explains his ideas clearly, he listens, and he 
+                    <strong>makes sure everyone on the team is heard.</strong> In open source, where
                     most talk happens in short comments between strangers, this is rare and very
                     valuable.
                 </p>
