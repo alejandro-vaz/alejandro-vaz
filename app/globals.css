@@ -1355,7 +1355,7 @@ strong:hover {
 .hire-hero {
     display: grid;
     min-height: calc(100svh - var(--nav-height));
-    grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
     align-items: center;
     gap: clamp(2rem, 5vw, 5rem);
     padding-block: 2rem;

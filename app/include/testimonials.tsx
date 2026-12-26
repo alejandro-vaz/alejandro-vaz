@@ -30,11 +30,7 @@ const testimonials = {
         quote: (
             <>
                 <p>
-                    I had the pleasure of working with Alejandro Vaz on smallvec v2, and it was a
-                    really good experience.
-                </p>
-                <p>
-                    Some people write code like they are building a wall around themselves. Alejandro
+                    … Some people write code like they are building a wall around themselves. Alejandro
                     builds bridges. <strong>He works on the code, but he also works on the space
                     between people:</strong> he explains his ideas clearly, he listens, and he
                     <strong> makes sure everyone on the team is heard.</strong> In open source, where

@@ -13,11 +13,6 @@ export default function Hire() {
                             <strong>your team</strong>
                         </span>
                     </h1>
-                </div>
-
-                <div className="hire-showcase">
-                    <TestimonialCard name="Khashayar Fereidani" className="hire-featured-testimonial" />
-
                     <div className="hire-actions">
                         <a className="action-button hire-button" href="/cv.pdf">
                             Take a look at my CV
@@ -31,6 +26,10 @@ export default function Hire() {
                             See my LinkedIn
                         </a>
                     </div>
+                </div>
+
+                <div className="hire-showcase">
+                    <TestimonialCard name="Khashayar Fereidani" className="hire-featured-testimonial" />
                 </div>
             </section>
             <Testimonials names={["Gaurav Pawar"]} className="hire-gaurav-testimonial" />
