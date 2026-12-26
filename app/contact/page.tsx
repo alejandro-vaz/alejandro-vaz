@@ -9,7 +9,7 @@ export default function Contact() {
                         eyebrow="CONTACT"
                         title="Talk to me."
                         titleId="contact-page-title"
-                        heading="h1"
+                        Heading="h1"
                     />
                     <nav className="contact-methods" aria-label="Ways to contact Alejandro">
                         <a
@@ -65,7 +65,7 @@ export default function Contact() {
                         eyebrow="ELSEWHERE"
                         title="My profiles."
                         titleId="contact-profiles-title"
-                        heading="h2"
+                        Heading="h2"
                     />
                     <nav className="contact-methods" aria-label="Alejandro's profiles">
                         <a

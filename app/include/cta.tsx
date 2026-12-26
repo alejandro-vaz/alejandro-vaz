@@ -1,29 +1,25 @@
-type CallToActionProps = {
-    titleId: string;
-    title: string;
-    description: string;
-    href: string;
-    linkText: string;
-    eyebrow?: string;
-    secondaryHref?: string;
-    secondaryText?: string;
-};
-
 export default function CallToAction({
     titleId,
     title,
     description,
     href,
     linkText,
-    eyebrow = "LET’S TALK",
     secondaryHref,
     secondaryText,
-}: CallToActionProps) {
+}: {
+    titleId: string;
+    title: string;
+    description: string;
+    href: string;
+    linkText: string;
+    secondaryHref?: string;
+    secondaryText?: string;
+}) {
     return (
         <section className="migration-cta" aria-labelledby={titleId}>
             <div className="migration-cta-card">
                 <div className="migration-cta-copy">
-                    <span className="section-eyebrow">{eyebrow}</span>
+                    <span className="section-eyebrow">LET'S TALK</span>
                     <h2 id={titleId}>{title}</h2>
                     <p>{description}</p>
                 </div>
