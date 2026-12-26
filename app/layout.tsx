@@ -7,30 +7,30 @@ import Newsletter from "./components/newsletter";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  display: "swap",
+    subsets: ["latin"],
+    variable: "--font-space-grotesk",
+    display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Alejandro Vaz",
-  description: "",
+    title: "Alejandro Vaz",
+    description: "",
 };
 
 export default function RootLayout({
-  children,
+    children,
 }: Readonly<{
-  children: React.ReactNode;
+    children: React.ReactNode;
 }>) {
-  return (
-    <html lang="en" className={spaceGrotesk.variable}>
-      <body>
-        <Ambient />
-        <Navbar />
-        {children}
-        <Newsletter />
-        <Analytics />
-      </body>
-    </html>
-  );
+    return (
+        <html lang="en" className={spaceGrotesk.variable}>
+            <body>
+                <Ambient />
+                <Navbar />
+                {children}
+                <Newsletter />
+                <Analytics />
+            </body>
+        </html>
+    );
 }

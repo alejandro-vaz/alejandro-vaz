@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny-ps" version="1.2" viewBox="0 0 64 64">
-  <title>Alejandro Vaz</title>
-  <desc>A dark AV monogram centered on a warm orange background.</desc>
-  <rect width="64" height="64" rx="14" fill="#ed9a61"/>
-  <path d="M10 44 22 20l12 24M15 35h14M31 20l12 24 12-24" fill="none" stroke="#2b211b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <title>Alejandro Vaz</title>
+    <desc>A dark AV monogram centered on a warm orange background.</desc>
+    <rect width="64" height="64" rx="14" fill="#ed9a61"/>
+    <path d="M10 44 22 20l12 24M15 35h14M31 20l12 24 12-24" fill="none" stroke="#2b211b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
