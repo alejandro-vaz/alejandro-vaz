@@ -96,7 +96,7 @@ export default function Hire() {
                     </div>
                     <dl className="hire-impact-stats">
                         <div>
-                            <dt>1.7B+</dt>
+                            <dt>1.8B+</dt>
                             <dd>downloads</dd>
                         </div>
                         <div>
